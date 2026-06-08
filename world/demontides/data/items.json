@@ -1,0 +1,2675 @@
+{
+  "base_id": 12700000,
+  "items": [
+    {
+      "name": "Beebz Body Arctic",
+      "classification": "useful",
+      "region": "Shiverbeaks",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": true,
+      "guids": [
+        "db5699ec-de6a-42ed-9cc5-70ae836d0005"
+      ],
+      "id": 12700000,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Body Arctic Variant",
+      "classification": "filler",
+      "region": "Shiverbeaks",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "994ac5f6-7da6-438b-8874-3c39cd8238c2"
+      ],
+      "id": 12700001,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Body Barbarian",
+      "classification": "useful",
+      "region": "Thuintir",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": true,
+      "guids": [
+        "715dbbd1-c055-4250-8831-b9c68d765e4b"
+      ],
+      "id": 12700002,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Body Barbarian Variant",
+      "classification": "filler",
+      "region": "Thuintir",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "5ac57940-639a-4a9a-8fef-a7cff1f56ab1"
+      ],
+      "id": 12700003,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Body Chum",
+      "classification": "useful",
+      "region": "Lokitana",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": true,
+      "guids": [
+        "2bf3781c-7389-472c-b55c-9836b5070dec"
+      ],
+      "id": 12700004,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Body Chum Variant",
+      "classification": "filler",
+      "region": "Lokitana",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "416887b3-969b-40ca-a619-2c52663a4db4"
+      ],
+      "id": 12700005,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Body DK Space",
+      "classification": "filler",
+      "region": "Thuintir",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "642593d8-1bb5-4189-9090-0cfa06f3dc68"
+      ],
+      "id": 12700006,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Body Decora",
+      "classification": "useful",
+      "region": "Shiverbeaks",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": true,
+      "guids": [
+        "80187146-8c6c-4539-902b-767fa907e75d"
+      ],
+      "id": 12700007,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Body Decora Variant",
+      "classification": "filler",
+      "region": "Shiverbeaks",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "84632968-c1ba-4a24-8924-53e2521b8dd4"
+      ],
+      "id": 12700008,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Body Default Dress Variant 1",
+      "classification": "filler",
+      "region": "Lokitana",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "b0eb2e54-23e8-4079-a89a-c01d03238487"
+      ],
+      "id": 12700009,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Body Default Dress Variant 2",
+      "classification": "filler",
+      "region": "Lokitana",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "e1d51818-c82e-42e5-be80-405274eebec5"
+      ],
+      "id": 12700010,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Body Default Variant",
+      "classification": "filler",
+      "region": "Lokitana",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "ad65d6ea-91bf-41b1-9b74-8e84609850f1"
+      ],
+      "id": 12700011,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Body Drip",
+      "classification": "useful",
+      "region": "Lokitana",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": true,
+      "guids": [
+        "77ed4b86-c30d-4ab5-96a8-549dbf8e86a9"
+      ],
+      "id": 12700012,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Body Drip Variant",
+      "classification": "filler",
+      "region": "Lokitana",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "486507d8-07dc-4c99-bb9b-95fbd7b243c2"
+      ],
+      "id": 12700013,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Body Gamer",
+      "classification": "useful",
+      "region": "Thuintir",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": true,
+      "guids": [
+        "2f8efa2f-08fc-467e-9958-913396f895da"
+      ],
+      "id": 12700014,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Body Gamer Variant AggroCrab",
+      "classification": "filler",
+      "region": "Thuintir",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "318adfe0-81b7-4106-a900-6b5f328adf1b"
+      ],
+      "id": 12700015,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Body Gamer Variant BBU",
+      "classification": "filler",
+      "region": "Thuintir",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "aa559cf0-437b-4cfa-88e1-fd3460c7f854"
+      ],
+      "id": 12700016,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Body Gamer Variant Crosscode",
+      "classification": "filler",
+      "region": "Thuintir",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "0ae57d84-0065-482f-9dcb-5fe857e44949"
+      ],
+      "id": 12700017,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Body Gamer Variant DT1",
+      "classification": "filler",
+      "region": "Thuintir",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "3424cce8-4c3f-4d1b-9eb5-4d3c25ea728f"
+      ],
+      "id": 12700018,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Body Gamer Variant GearGrit",
+      "classification": "filler",
+      "region": "Thuintir",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "0cf41f9c-c145-470d-acbc-e35faa54d517"
+      ],
+      "id": 12700019,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Body Gamer Variant Grapple Dog",
+      "classification": "filler",
+      "region": "Thuintir",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "90f2078e-6c6e-4e65-a7f1-d0d5f0d32596"
+      ],
+      "id": 12700020,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Body Gamer Variant Skellboy",
+      "classification": "filler",
+      "region": "Thuintir",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "743b79c3-b0a6-4beb-8f67-190a8023f461"
+      ],
+      "id": 12700021,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Body Gamer Variant Slimesan",
+      "classification": "filler",
+      "region": "Thuintir",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "cf8376da-1592-4b6e-93fb-5911cc0a66b3"
+      ],
+      "id": 12700022,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Body Gamer Variant Tako",
+      "classification": "filler",
+      "region": "Thuintir",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "0d1aa9fe-03a6-4896-899d-8b8e5ecf0058"
+      ],
+      "id": 12700023,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Body Gamer Variant Unbeatable",
+      "classification": "filler",
+      "region": "Thuintir",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "30bb59b6-4d40-4e96-ac27-b3fd4d646473"
+      ],
+      "id": 12700024,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Body Gearserker",
+      "classification": "useful",
+      "region": "Shiverbeaks",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": true,
+      "guids": [
+        "f8167cfb-fb15-47a9-8fe7-98c5f6542172"
+      ],
+      "id": 12700025,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Body Gearserker Variant",
+      "classification": "filler",
+      "region": "Shiverbeaks",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "03b09f03-519a-4d12-b335-69a61af2244e"
+      ],
+      "id": 12700026,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Body Kappernian",
+      "classification": "useful",
+      "region": "Thuintir",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": true,
+      "guids": [
+        "da186cab-3c79-4340-b8b4-cdb285186e79"
+      ],
+      "id": 12700027,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Body Kappernian Variant 1",
+      "classification": "filler",
+      "region": "Thuintir",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "ebb7e707-c511-4c19-99aa-1d55f38f2e3a"
+      ],
+      "id": 12700028,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Body Kappernian Variant 2",
+      "classification": "filler",
+      "region": "Thuintir",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "670856cc-796d-42ca-94eb-3b254a7f5d44"
+      ],
+      "id": 12700029,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Body Knight",
+      "classification": "useful",
+      "region": "Thuintir",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": true,
+      "guids": [
+        "1debf6f2-4423-4569-848c-73aec1231e14"
+      ],
+      "id": 12700030,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Body Knight Variant",
+      "classification": "filler",
+      "region": "Thuintir",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "9da14250-bb10-4865-8338-fc8272fe7705"
+      ],
+      "id": 12700031,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Body Midgi Barrel",
+      "classification": "filler",
+      "region": "Thuintir",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "e8f85d56-5295-4296-b213-1e9970915b47"
+      ],
+      "id": 12700032,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Body Pirate",
+      "classification": "useful",
+      "region": "Lokitana",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": true,
+      "guids": [
+        "3f6c2fe5-2f1a-43d9-b6ca-0bc68d8e9759"
+      ],
+      "id": 12700033,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Body Pirate Variant",
+      "classification": "filler",
+      "region": "Lokitana",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "8c78eea2-dc22-47d2-a8ac-bdc9963c4f33"
+      ],
+      "id": 12700034,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Body Rain",
+      "classification": "useful",
+      "region": "Shiverbeaks",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": true,
+      "guids": [
+        "cc7583db-249a-48b0-98d8-2fff1a5acfe8"
+      ],
+      "id": 12700035,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Body Rain Variant",
+      "classification": "filler",
+      "region": "Shiverbeaks",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "bd1c260c-d852-4a71-8ae6-2cc63ce363f5"
+      ],
+      "id": 12700036,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Body Roc",
+      "classification": "useful",
+      "region": "Thuintir",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": true,
+      "guids": [
+        "e0634c65-ae50-4988-be27-2055cddb0c84"
+      ],
+      "id": 12700037,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Body Roc Variant",
+      "classification": "filler",
+      "region": "Thuintir",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "b81e7799-1628-474d-bbf5-bca7dbaf2829"
+      ],
+      "id": 12700038,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Body Scientist",
+      "classification": "useful",
+      "region": "Shiverbeaks",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": true,
+      "guids": [
+        "db168bd9-8e85-4b98-9579-39f4c3b1e162"
+      ],
+      "id": 12700039,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Body Scientist Variant",
+      "classification": "filler",
+      "region": "Shiverbeaks",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "b28d3611-eccd-414f-a9a7-920b71bb75ab"
+      ],
+      "id": 12700040,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Body Skeleton",
+      "classification": "useful",
+      "region": "Shiverbeaks",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": true,
+      "guids": [
+        "6abd7a10-cfc2-4748-932f-e1a0b64b9edb"
+      ],
+      "id": 12700041,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Body Skeleton Variant",
+      "classification": "filler",
+      "region": "Shiverbeaks",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "2c0a6448-64f8-4363-8a66-c5e403f4351f"
+      ],
+      "id": 12700042,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Body Summer Fit",
+      "classification": "useful",
+      "region": "Lokitana",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": true,
+      "guids": [
+        "95dd952a-ad4d-47a3-8f87-f5c1623d2e2b"
+      ],
+      "id": 12700043,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Body Summer Fit Variant",
+      "classification": "filler",
+      "region": "Lokitana",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "6b46484b-3c4b-4f1f-932c-8a7e981cfc10"
+      ],
+      "id": 12700044,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Body Vindra",
+      "classification": "useful",
+      "region": "Thuintir",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": true,
+      "guids": [
+        "3ee83d0b-0e99-4309-81bc-e4504bb7b6ac"
+      ],
+      "id": 12700045,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Body Vindra Variant",
+      "classification": "filler",
+      "region": "Thuintir",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "3393924c-aff2-4519-8100-4e5e3abddcde"
+      ],
+      "id": 12700046,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Body Witch",
+      "classification": "useful",
+      "region": "Lokitana",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": true,
+      "guids": [
+        "803a11b2-ba52-492c-8467-895abc16d897"
+      ],
+      "id": 12700047,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Body Witch Variant",
+      "classification": "filler",
+      "region": "Lokitana",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "1ff4f50f-ac20-424f-a6e3-18f8c0c99f71"
+      ],
+      "id": 12700048,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Body Yakuza",
+      "classification": "useful",
+      "region": "Lokitana",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": true,
+      "guids": [
+        "c0a20288-7c09-4d36-acdf-fb843270816b"
+      ],
+      "id": 12700049,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Body Yakuza Variant",
+      "classification": "filler",
+      "region": "Lokitana",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "2315f397-fe9f-46aa-995e-a828946d12bb"
+      ],
+      "id": 12700050,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Head Arctic",
+      "classification": "useful",
+      "region": "Shiverbeaks",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": true,
+      "guids": [
+        "26f8e275-851e-4f48-9e1c-41b2dd7b0ec2"
+      ],
+      "id": 12700051,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Head Arctic Variant",
+      "classification": "filler",
+      "region": "Shiverbeaks",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "7ac76d94-2708-410e-9989-7f475fbfcddb"
+      ],
+      "id": 12700052,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Head Barbarian",
+      "classification": "useful",
+      "region": "Thuintir",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": true,
+      "guids": [
+        "2401aad5-d918-4bc6-9a7c-831866e81e0e"
+      ],
+      "id": 12700053,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Head Barbarian Variant",
+      "classification": "filler",
+      "region": "Thuintir",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "336bdd17-d416-454b-8876-9e5bdecf951c"
+      ],
+      "id": 12700054,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Head Chum",
+      "classification": "useful",
+      "region": "Lokitana",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": true,
+      "guids": [
+        "59cf2c16-0346-4540-b408-aff1ce5b0b3e"
+      ],
+      "id": 12700055,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Head Chum Variant",
+      "classification": "filler",
+      "region": "Lokitana",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "20a6ef19-0bbf-4bd9-b33a-c7fb4bdd108b"
+      ],
+      "id": 12700056,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Head DK Space",
+      "classification": "filler",
+      "region": "Thuintir",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "f018ce6b-5e9b-4de3-955b-519f293188a5"
+      ],
+      "id": 12700057,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Head Decora",
+      "classification": "useful",
+      "region": "Shiverbeaks",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": true,
+      "guids": [
+        "7e684605-b55b-4ab6-943c-6663cb2739b8"
+      ],
+      "id": 12700058,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Head Decora Variant",
+      "classification": "filler",
+      "region": "Shiverbeaks",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "32b59917-8a04-418a-acf7-6ced081e4291"
+      ],
+      "id": 12700059,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Head Default Variant 1",
+      "classification": "filler",
+      "region": "Lokitana",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "c198dbf8-b45f-479a-a43f-1063b0071c0f"
+      ],
+      "id": 12700060,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Head Default Variant 2",
+      "classification": "filler",
+      "region": "Lokitana",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "e7dc10eb-f42a-4bba-9a69-4f53304b6fc4"
+      ],
+      "id": 12700061,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Head Default Variant 3",
+      "classification": "filler",
+      "region": "Lokitana",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "8a2a2c6d-25b5-4356-bc15-9cee461c3736"
+      ],
+      "id": 12700062,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Head Drip",
+      "classification": "useful",
+      "region": "Lokitana",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": true,
+      "guids": [
+        "18e7875c-28d3-4f50-840d-a6f2a8d876fa"
+      ],
+      "id": 12700063,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Head Drip Variant",
+      "classification": "filler",
+      "region": "Lokitana",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "58b8d9f7-6297-4277-aa16-2c5f514a5c75"
+      ],
+      "id": 12700064,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Head Gamer",
+      "classification": "useful",
+      "region": "Thuintir",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": true,
+      "guids": [
+        "264c4191-5814-426a-8723-baf9229e85f3"
+      ],
+      "id": 12700065,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Head Gamer Variant AggroCrab",
+      "classification": "filler",
+      "region": "Thuintir",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "2b6de596-81ce-4461-a118-fbb413bbd903"
+      ],
+      "id": 12700066,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Head Gamer Variant BBU",
+      "classification": "filler",
+      "region": "Thuintir",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "1be75086-c333-4900-8ca3-c522698684ae"
+      ],
+      "id": 12700067,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Head Gamer Variant Crosscode",
+      "classification": "filler",
+      "region": "Thuintir",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "26843fed-51b6-48e1-b681-2805df9e3495"
+      ],
+      "id": 12700068,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Head Gamer Variant DT1",
+      "classification": "filler",
+      "region": "Thuintir",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "ad94dc95-5154-4a7e-af7b-35e1780ac587"
+      ],
+      "id": 12700069,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Head Gamer Variant GearGrit",
+      "classification": "filler",
+      "region": "Thuintir",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "5086ba51-216b-4444-85dd-2595808c17a2"
+      ],
+      "id": 12700070,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Head Gamer Variant Grapple Dog",
+      "classification": "filler",
+      "region": "Thuintir",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "95dc6ddb-3e69-44eb-beed-3821028913f4"
+      ],
+      "id": 12700071,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Head Gamer Variant Skellboy",
+      "classification": "filler",
+      "region": "Thuintir",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "3dd72d8f-b8cc-4d88-9cb1-39e3dcc61702"
+      ],
+      "id": 12700072,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Head Gamer Variant Slimesan",
+      "classification": "filler",
+      "region": "Thuintir",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "7ed33637-14ec-445c-9100-a5f4d0c1e351"
+      ],
+      "id": 12700073,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Head Gamer Variant Tako",
+      "classification": "filler",
+      "region": "Thuintir",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "50c54f53-a10f-472d-8bb8-e72d2655edca"
+      ],
+      "id": 12700074,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Head Gamer Variant Unbeatable",
+      "classification": "filler",
+      "region": "Thuintir",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "36497a64-e67d-4617-bac3-7ee8c84f45f7"
+      ],
+      "id": 12700075,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Head Gearserker",
+      "classification": "useful",
+      "region": "Shiverbeaks",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": true,
+      "guids": [
+        "b255051f-baad-492d-a2d3-49ca639960c7"
+      ],
+      "id": 12700076,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Head Gearserker Variant",
+      "classification": "filler",
+      "region": "Shiverbeaks",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "8670e826-af67-47b7-a354-23ce5ff1b349"
+      ],
+      "id": 12700077,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Head Kappernian",
+      "classification": "useful",
+      "region": "Thuintir",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": true,
+      "guids": [
+        "f2380cf3-2d35-450e-8b66-863f2f4d8390"
+      ],
+      "id": 12700078,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Head Kappernian Variant 1",
+      "classification": "filler",
+      "region": "Thuintir",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "30097bec-19db-4483-9a44-f25ec6f5c7eb"
+      ],
+      "id": 12700079,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Head Kappernian Variant 2",
+      "classification": "filler",
+      "region": "Thuintir",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "662b3c70-d3c0-43a9-9427-52c05ea7a68e"
+      ],
+      "id": 12700080,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Head Kappernian Variant 3",
+      "classification": "filler",
+      "region": "Thuintir",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "196b8972-6107-4594-b7f1-6328542a875f"
+      ],
+      "id": 12700081,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Head Knight",
+      "classification": "useful",
+      "region": "Thuintir",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": true,
+      "guids": [
+        "72c42b90-5ff6-4a6b-ae7d-71aef67bb536"
+      ],
+      "id": 12700082,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Head Knight Variant",
+      "classification": "filler",
+      "region": "Thuintir",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "6e36ea2f-ce4a-483b-a811-d8414701b727"
+      ],
+      "id": 12700083,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Head Luci Glasses",
+      "classification": "filler",
+      "region": "Thuintir",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "7c4f3914-e70d-48bb-b4ba-fc8d8c007894"
+      ],
+      "id": 12700084,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Head Luci Glasses Variant",
+      "classification": "filler",
+      "region": "Thuintir",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "38ea4abc-ff55-437e-b23a-94f2bbc3c990"
+      ],
+      "id": 12700085,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Head Pirate",
+      "classification": "useful",
+      "region": "Lokitana",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": true,
+      "guids": [
+        "27275d80-1738-444e-923e-226229f53246"
+      ],
+      "id": 12700086,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Head Pirate Variant",
+      "classification": "filler",
+      "region": "Lokitana",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "2289bcbb-909d-455d-aacc-6f9418834441"
+      ],
+      "id": 12700087,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Head Rain",
+      "classification": "useful",
+      "region": "Shiverbeaks",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": true,
+      "guids": [
+        "d4151b41-ea23-4c20-9b68-2bcf1d7c00f2"
+      ],
+      "id": 12700088,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Head Rain Variant 1",
+      "classification": "filler",
+      "region": "Shiverbeaks",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "4e9a56a0-3955-46f2-be12-7756cdfd081d"
+      ],
+      "id": 12700089,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Head Rain Variant 2",
+      "classification": "filler",
+      "region": "Shiverbeaks",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "45af9fdf-c72a-4a80-b118-0ee021aae442"
+      ],
+      "id": 12700090,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Head Roc",
+      "classification": "useful",
+      "region": "Thuintir",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": true,
+      "guids": [
+        "5aacc57e-fecb-4a1c-9f89-56dd2588c969"
+      ],
+      "id": 12700091,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Head Roc Variant",
+      "classification": "filler",
+      "region": "Thuintir",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "df65c9e8-ea66-4f4a-bb34-a4e8e69794dc"
+      ],
+      "id": 12700092,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Head Scientist",
+      "classification": "useful",
+      "region": "Shiverbeaks",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": true,
+      "guids": [
+        "70faf238-56c8-4f32-a870-b66b9d17480b"
+      ],
+      "id": 12700093,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Head Scientist Variant",
+      "classification": "filler",
+      "region": "Shiverbeaks",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "26728f11-9083-4055-813d-e9be1dacef44"
+      ],
+      "id": 12700094,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Head Skeleton",
+      "classification": "useful",
+      "region": "Shiverbeaks",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": true,
+      "guids": [
+        "b4b35b8a-e990-4e56-b706-7641708f4fb5"
+      ],
+      "id": 12700095,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Head Skeleton Variant 1",
+      "classification": "filler",
+      "region": "Shiverbeaks",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "fc35033a-abd1-41fb-9c87-7b2cc1281ffc"
+      ],
+      "id": 12700096,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Head Skeleton Variant 2",
+      "classification": "filler",
+      "region": "Shiverbeaks",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "79df4fda-97ae-4d5d-9a0c-7b064f139624"
+      ],
+      "id": 12700097,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Head Summer Fit",
+      "classification": "useful",
+      "region": "Lokitana",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": true,
+      "guids": [
+        "a031acec-0dab-46e3-9145-3058b4f09e80"
+      ],
+      "id": 12700098,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Head Summer Fit Variant",
+      "classification": "filler",
+      "region": "Lokitana",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "08b66d68-f353-4f10-a770-57c61afb7521"
+      ],
+      "id": 12700099,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Head Vindra",
+      "classification": "useful",
+      "region": "Thuintir",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": true,
+      "guids": [
+        "0db3c2ac-980d-4c6a-a88c-dbedf7dee9f5"
+      ],
+      "id": 12700100,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Head Vindra Variant",
+      "classification": "filler",
+      "region": "Thuintir",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "bb5f3738-adf0-44e7-b36c-cd11f17c95f6"
+      ],
+      "id": 12700101,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Head Witch",
+      "classification": "useful",
+      "region": "Lokitana",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": true,
+      "guids": [
+        "0ebe45b0-fa09-4fb6-aef3-691c2a71de21"
+      ],
+      "id": 12700102,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Head Witch Variant 1",
+      "classification": "filler",
+      "region": "Lokitana",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "8b20e389-2218-49d9-9a1e-c73fcc78a4ed"
+      ],
+      "id": 12700103,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Head Witch Variant 2",
+      "classification": "filler",
+      "region": "Lokitana",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "96406a3d-2246-46bc-a6b9-d052681da7d6"
+      ],
+      "id": 12700104,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Head Yakuza",
+      "classification": "useful",
+      "region": "Lokitana",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": true,
+      "guids": [
+        "fa363b0d-5a49-4dd8-8909-0dd3f96dd1b7"
+      ],
+      "id": 12700105,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Head Yakuza Variant",
+      "classification": "filler",
+      "region": "Lokitana",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "21fc2f87-9f40-4252-9aaf-86838097733f"
+      ],
+      "id": 12700106,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Mask Bag",
+      "classification": "filler",
+      "region": "Thuintir",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "6e7d471e-5dff-48a8-8f67-9889015dd279"
+      ],
+      "id": 12700107,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Mask Bag Cereal",
+      "classification": "filler",
+      "region": "Thuintir",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "3eb7f4a9-ebcd-436f-97be-e275b642e692"
+      ],
+      "id": 12700108,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Mask Demon",
+      "classification": "filler",
+      "region": "Thuintir",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "98090168-d79e-46b4-bdc0-17b8652431e8"
+      ],
+      "id": 12700109,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Mask Demon Fish",
+      "classification": "filler",
+      "region": "Thuintir",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "530ec2af-5124-4b17-b2c0-9b3cf90c1a61"
+      ],
+      "id": 12700110,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Mask Lamp",
+      "classification": "filler",
+      "region": "Shiverbeaks",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "622fa204-cfd6-457b-b35c-a0e938834072"
+      ],
+      "id": 12700111,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Mask Lamp Toy",
+      "classification": "filler",
+      "region": "Shiverbeaks",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "e13d2644-7dbe-46ff-aceb-5a10a02bef29"
+      ],
+      "id": 12700112,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Mask Skeleton",
+      "classification": "filler",
+      "region": "Thuintir",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "f4a735a2-efb0-4d57-91af-e3c72e47ebcc"
+      ],
+      "id": 12700113,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Mask Skeleton Gold",
+      "classification": "filler",
+      "region": "Thuintir",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "8b1e2af4-c936-4673-85d3-8f6b84bb67a6"
+      ],
+      "id": 12700114,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Mask Skeleton Painted",
+      "classification": "filler",
+      "region": "Thuintir",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "a380e252-3d1f-4789-83d8-3241fe632dc3"
+      ],
+      "id": 12700115,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Mask Ski",
+      "classification": "filler",
+      "region": "Shiverbeaks",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "078d22e1-5e11-4039-a91d-2e70fcef06c6"
+      ],
+      "id": 12700116,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Mask Ski Negative",
+      "classification": "filler",
+      "region": "Shiverbeaks",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "b2149362-2123-4789-9117-ef15e6b02fc0"
+      ],
+      "id": 12700117,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Mask Ski Rave",
+      "classification": "filler",
+      "region": "Shiverbeaks",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "36e4dbc2-db08-4cfc-9e2c-bc17d0aeb4be"
+      ],
+      "id": 12700118,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Mask Space",
+      "classification": "filler",
+      "region": "Lokitana",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "319c1d83-ca40-4a6f-9cd0-2ff9a5044b04"
+      ],
+      "id": 12700119,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Mask Space Snail",
+      "classification": "filler",
+      "region": "Lokitana",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "c43001cc-9152-466f-8d73-397fb1e71efb"
+      ],
+      "id": 12700120,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Mask Trashbin",
+      "classification": "filler",
+      "region": "Lokitana",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "11374b2a-75a1-4c6f-8554-bb615a653a9b"
+      ],
+      "id": 12700121,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Mask Trashbin Angry",
+      "classification": "filler",
+      "region": "Lokitana",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "b79daf8a-0935-4809-a4fa-5b88432fd29e"
+      ],
+      "id": 12700122,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Mask Trashbin Creepy",
+      "classification": "filler",
+      "region": "Lokitana",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "fcac53b2-4c7b-4c4b-9b48-4c114e060d3a"
+      ],
+      "id": 12700123,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Mask Trashbin Happy",
+      "classification": "filler",
+      "region": "Lokitana",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "06958afb-4036-4701-b991-ec41e4108371"
+      ],
+      "id": 12700124,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Mask Wood",
+      "classification": "filler",
+      "region": "Lokitana",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "16092aab-8f8f-412e-8099-8956d62596e7"
+      ],
+      "id": 12700125,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Mask Wood Broken",
+      "classification": "filler",
+      "region": "Lokitana",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "503ebf6a-abe5-4111-aa2f-3ae9f80efb82"
+      ],
+      "id": 12700126,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Mask Wood Halloween",
+      "classification": "filler",
+      "region": "Lokitana",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "663bfa0d-fe7c-4615-b8f1-41b1189e83c8"
+      ],
+      "id": 12700127,
+      "quantity": 1
+    },
+    {
+      "name": "Beebz Mask Wood Punk",
+      "classification": "filler",
+      "region": "Lokitana",
+      "class": "OutfitItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "35a7090d-7c47-4355-9485-e71d8b2afc8d"
+      ],
+      "id": 12700128,
+      "quantity": 1
+    },
+    {
+      "name": "Golden Gear",
+      "classification": "progression",
+      "region": "Thuintir",
+      "class": "GearItemData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": true,
+      "guids": [
+        "0049b9d1-12ae-4412-8f80-066e7092f1d8",
+        "00689cad-ebbb-4585-8334-7d5c1eaeba3d",
+        "0822f429-0f7b-4acf-99f9-0d251d6b0821",
+        "0c07a885-c6b2-47ed-91be-9005907e7135",
+        "13c9705e-3b34-40f8-bc03-f208a48269d9",
+        "14fd0074-cf85-4a2c-86fd-c0790a1a8877",
+        "17f6edf5-7dd5-4ae4-94a4-4bf8fc1f04ba",
+        "1d8f69a7-94eb-4ec1-8be7-12c9e7b5daa4",
+        "21d1cb9e-8dae-49bb-bd34-c829d7c4a9c6",
+        "2700e2dc-3630-4d3c-a06b-84879328fe79",
+        "2b1c40ee-17e8-475b-aa16-1445ba39e644",
+        "2b8348a7-d1e0-48db-aea1-cee536c368e1",
+        "334aa1ad-a7bf-427d-aad5-c9b5a6851816",
+        "348e0f78-6b6d-497c-9013-ed2e6500ec9d",
+        "44783850-0201-4bc6-966a-395e5eba92fe",
+        "44bbb89a-64e2-43a9-8a97-d9320d8b8e52",
+        "4777bcc4-4bc4-483a-8d4d-a568a38208b8",
+        "53021f1e-1d8d-4367-a826-3a460eb4c259",
+        "54ed1036-b146-4561-a8a6-c087dd8fddcb",
+        "556088bb-1906-4d31-bd86-768552d1280e",
+        "5e8bc06f-7d90-422e-8ab0-3e6477aaaa02",
+        "75ad5adc-7a13-4304-9e6b-02d9898cac0b",
+        "771d1538-3e0a-41d5-b6e9-d77babee52bd",
+        "78e9fcef-8312-4886-a9e5-ffbef48124a5",
+        "7c666c19-0679-42fe-86a1-aa8caac1cee1",
+        "7d363363-b59d-495f-baff-bbd189e94560",
+        "8bc92076-20c7-445e-8883-83ff0e2dfc24",
+        "8c8f4612-a043-4623-994f-a0f0f44d6bbb",
+        "8da23e11-c76c-4765-8c42-3e6ae146d520",
+        "9691e282-09e6-4c08-98fe-deeb515ea19d",
+        "ab58ad9c-98ba-4f53-856a-7cae08b7f2b8",
+        "b6a38925-4d67-4c93-b644-d14bd6102fb0",
+        "b8182536-acf0-456c-b61b-4c2d8c825968",
+        "c002e50a-9516-4365-aa4d-ec474c305ab8",
+        "c1485ac7-3038-437d-934e-e584e0f3e944",
+        "c4b2b435-a241-4058-99f5-36e91e40956e",
+        "ca56ad4d-aabf-425c-b55d-9f7b678f3cfa",
+        "d04d0ecf-6e07-401e-b714-a11cd956e7a0",
+        "d124515a-f33a-4be4-a75d-51c703057f47",
+        "d238061e-7778-40b6-b983-2ddd6d15edf2",
+        "ebb563f7-b810-4a98-adb5-d3b548c83758",
+        "ee9af3c2-b8e1-4d38-a372-36323995f6a7",
+        "efa20536-dd8f-43c2-9dbc-29e0f623a0f6",
+        "f9fdf19e-a85d-4c2b-9725-c07551fc3774",
+        "fb45cdad-d0fa-47ef-9911-42ba762431ad"
+      ],
+      "id": 12700129,
+      "quantity": 45
+    },
+    {
+      "name": "Talisman - Attack - Boost Hand",
+      "classification": "progression",
+      "region": "Thuintir",
+      "class": "TalismanItemData",
+      "talismanCategory": "Attack",
+      "baseRewardForRandomizer": true,
+      "guids": [
+        "6cd18dd2-42ed-4c7f-bc11-d9ecd07a6671"
+      ],
+      "id": 12700130,
+      "quantity": 1
+    },
+    {
+      "name": "Talisman - Attack - BoostReflect",
+      "classification": "progression",
+      "region": "Thuintir",
+      "class": "TalismanItemData",
+      "talismanCategory": "shared",
+      "baseRewardForRandomizer": true,
+      "guids": [
+        "9697324c-3bf1-4fb9-b7d3-04b3276fa370"
+      ],
+      "id": 12700131,
+      "quantity": 1
+    },
+    {
+      "name": "Talisman - Attack - Knee Angle",
+      "classification": "progression",
+      "region": "Shiverbeaks",
+      "class": "TalismanItemData",
+      "talismanCategory": "Attack",
+      "baseRewardForRandomizer": true,
+      "guids": [
+        "0f653d33-e14d-487f-8fb3-8f894dba7f60"
+      ],
+      "id": 12700132,
+      "quantity": 1
+    },
+    {
+      "name": "Talisman - Attack - RicochetBeast",
+      "classification": "progression",
+      "region": "Thuintir",
+      "class": "TalismanItemData",
+      "talismanCategory": "Attack",
+      "baseRewardForRandomizer": true,
+      "guids": [
+        "47129810-6b62-4aaf-b73d-b222096a2f8c"
+      ],
+      "id": 12700133,
+      "quantity": 1
+    },
+    {
+      "name": "Talisman - Attack - Rocket",
+      "classification": "useful",
+      "region": "Lokitana",
+      "class": "TalismanItemData",
+      "talismanCategory": "Attack",
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "2ac917d4-3d30-4e82-8a6b-30e6bb4da2bd"
+      ],
+      "id": 12700134,
+      "quantity": 1
+    },
+    {
+      "name": "Talisman - Attack - ShoulderTackle",
+      "classification": "progression",
+      "region": "Shiverbeaks",
+      "class": "TalismanItemData",
+      "talismanCategory": "shared",
+      "baseRewardForRandomizer": true,
+      "guids": [
+        "c0959e35-e547-40bd-af1f-10f3b8fb4f48"
+      ],
+      "id": 12700135,
+      "quantity": 1
+    },
+    {
+      "name": "Talisman - Attack - Speed Boost",
+      "classification": "progression",
+      "region": "Shiverbeaks",
+      "class": "TalismanItemData",
+      "talismanCategory": "shared",
+      "baseRewardForRandomizer": true,
+      "guids": [
+        "24a46372-b12e-428d-8b1e-ac13478d46d6"
+      ],
+      "id": 12700136,
+      "quantity": 1
+    },
+    {
+      "name": "Talisman - Attack - Wall Runner",
+      "classification": "progression",
+      "region": "Lokitana",
+      "class": "TalismanItemData",
+      "talismanCategory": "shared",
+      "baseRewardForRandomizer": true,
+      "guids": [
+        "6af19221-0931-4bcc-b416-63aaa7c460e0"
+      ],
+      "id": 12700137,
+      "quantity": 1
+    },
+    {
+      "name": "Talisman - Bat - Arrow",
+      "classification": "useful",
+      "region": "Lokitana",
+      "class": "TalismanItemData",
+      "talismanCategory": "Bat",
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "f9255c20-1f4c-4920-8e14-e251d786d9e4"
+      ],
+      "id": 12700138,
+      "quantity": 1
+    },
+    {
+      "name": "Talisman - Bat - BBall",
+      "classification": "progression",
+      "region": "Shiverbeaks",
+      "class": "TalismanItemData",
+      "talismanCategory": "Bat",
+      "baseRewardForRandomizer": true,
+      "guids": [
+        "5313c248-bf3d-4410-b26e-791acfee2f44"
+      ],
+      "id": 12700139,
+      "quantity": 1
+    },
+    {
+      "name": "Talisman - Bat - Bat Glide",
+      "classification": "progression",
+      "region": "Shiverbeaks",
+      "class": "TalismanItemData",
+      "talismanCategory": "Bat",
+      "baseRewardForRandomizer": true,
+      "guids": [
+        "d6ebd6d6-0007-4ce5-ba89-3852bcdb5d4d"
+      ],
+      "id": 12700140,
+      "quantity": 1
+    },
+    {
+      "name": "Talisman - Bat - Boost",
+      "classification": "useful",
+      "region": "Lokitana",
+      "class": "TalismanItemData",
+      "talismanCategory": "Bat",
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "cf6c025b-de8a-4309-b6a8-6498af66e18b"
+      ],
+      "id": 12700141,
+      "quantity": 1
+    },
+    {
+      "name": "Talisman - Bat - Cannonball Leap",
+      "classification": "useful",
+      "region": "Lokitana",
+      "class": "TalismanItemData",
+      "talismanCategory": "Bat",
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "5a36643b-79c6-43ec-8abc-1ef6a1309f27"
+      ],
+      "id": 12700142,
+      "quantity": 1
+    },
+    {
+      "name": "Talisman - Bat - Cannonball Momentum",
+      "classification": "useful",
+      "region": "Lokitana",
+      "class": "TalismanItemData",
+      "talismanCategory": "Bat",
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "7f68da36-22bb-4bdf-bad3-a4c6eccaf6b2"
+      ],
+      "id": 12700143,
+      "quantity": 1
+    },
+    {
+      "name": "Talisman - Bat - Cannonbat",
+      "classification": "progression",
+      "region": "Shiverbeaks",
+      "class": "TalismanItemData",
+      "talismanCategory": "Bat",
+      "baseRewardForRandomizer": true,
+      "guids": [
+        "453a355d-3a6b-450a-b152-7de0843782ca"
+      ],
+      "id": 12700144,
+      "quantity": 1
+    },
+    {
+      "name": "Talisman - Bat - Dash",
+      "classification": "useful",
+      "region": "Thuintir",
+      "class": "TalismanItemData",
+      "talismanCategory": "Bat",
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "82b9dd40-d73d-46c1-aa30-92b60ce70e5d"
+      ],
+      "id": 12700145,
+      "quantity": 1
+    },
+    {
+      "name": "Talisman - Bat - Flutter",
+      "classification": "progression",
+      "region": "Lokitana",
+      "class": "TalismanItemData",
+      "talismanCategory": "Bat",
+      "baseRewardForRandomizer": true,
+      "guids": [
+        "63503175-df3a-42af-b7fc-44a2b20179f3"
+      ],
+      "id": 12700146,
+      "quantity": 1
+    },
+    {
+      "name": "Talisman - Bat - Optica",
+      "classification": "useful",
+      "region": "Lokitana",
+      "class": "TalismanItemData",
+      "talismanCategory": "Bat",
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "7583223d-834c-465b-84b3-0c2e50cbb37e"
+      ],
+      "id": 12700147,
+      "quantity": 1
+    },
+    {
+      "name": "Talisman - Bat - Super BatJump",
+      "classification": "progression",
+      "region": "Thuintir",
+      "class": "TalismanItemData",
+      "talismanCategory": "Bat",
+      "baseRewardForRandomizer": true,
+      "guids": [
+        "91010b76-f541-421c-8726-61071a8039c3"
+      ],
+      "id": 12700148,
+      "quantity": 1
+    },
+    {
+      "name": "Talisman - Human - 2D Mode",
+      "classification": "useful",
+      "region": "Lokitana",
+      "class": "TalismanItemData",
+      "talismanCategory": "shared",
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "ffce5776-cc8f-46ae-9fa3-4bed653268a9"
+      ],
+      "id": 12700149,
+      "quantity": 1
+    },
+    {
+      "name": "Talisman - Human - BigHeadMode",
+      "classification": "useful",
+      "region": "Shiverbeaks",
+      "class": "TalismanItemData",
+      "talismanCategory": "shared",
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "52901f20-0ba1-4c21-af05-42719e23fe9f"
+      ],
+      "id": 12700150,
+      "quantity": 1
+    },
+    {
+      "name": "Talisman - Human - BubbleBlue",
+      "classification": "progression",
+      "region": "Shiverbeaks",
+      "class": "TalismanItemData",
+      "talismanCategory": "shared",
+      "baseRewardForRandomizer": true,
+      "guids": [
+        "ba2b3a6a-4e84-428f-99e3-8b5543c7865a"
+      ],
+      "id": 12700151,
+      "quantity": 1
+    },
+    {
+      "name": "Talisman - Human - BubbleWhite",
+      "classification": "progression",
+      "region": "Lokitana",
+      "class": "TalismanItemData",
+      "talismanCategory": "shared",
+      "baseRewardForRandomizer": true,
+      "guids": [
+        "63b2b4fe-2bf9-40ce-8d40-21e6273d5578"
+      ],
+      "id": 12700152,
+      "quantity": 1
+    },
+    {
+      "name": "Talisman - Human - BulletTime",
+      "classification": "progression",
+      "region": "Shiverbeaks",
+      "class": "TalismanItemData",
+      "talismanCategory": "shared",
+      "baseRewardForRandomizer": true,
+      "guids": [
+        "8a7248d3-4a6c-4e9d-a06a-e3a976a8c8cc"
+      ],
+      "id": 12700153,
+      "quantity": 1
+    },
+    {
+      "name": "Talisman - Human - CollectorSphere",
+      "classification": "progression",
+      "region": "Lokitana",
+      "class": "TalismanItemData",
+      "talismanCategory": "shared",
+      "baseRewardForRandomizer": true,
+      "guids": [
+        "b551f71a-dbb4-47a6-a367-7a4ae3494514"
+      ],
+      "id": 12700154,
+      "quantity": 1
+    },
+    {
+      "name": "Talisman - Human - Dimension Hop",
+      "classification": "progression",
+      "region": "Shiverbeaks",
+      "class": "TalismanItemData",
+      "talismanCategory": "shared",
+      "baseRewardForRandomizer": true,
+      "guids": [
+        "d2a7826f-24df-451b-b421-059c177a76e4"
+      ],
+      "id": 12700155,
+      "quantity": 1
+    },
+    {
+      "name": "Talisman - Human - DroneMode",
+      "classification": "progression",
+      "region": "Lokitana",
+      "class": "TalismanItemData",
+      "talismanCategory": "shared",
+      "baseRewardForRandomizer": true,
+      "guids": [
+        "0ba0db7a-ab8e-44dc-8dd6-5c56f1a7d85d"
+      ],
+      "id": 12700156,
+      "quantity": 1
+    },
+    {
+      "name": "Talisman - Human - EyetemFinder",
+      "classification": "useful",
+      "region": "Shiverbeaks",
+      "class": "TalismanItemData",
+      "talismanCategory": "shared",
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "07dbd5e0-2f18-4243-b74a-e6ed840012ab"
+      ],
+      "id": 12700157,
+      "quantity": 1
+    },
+    {
+      "name": "Talisman - Human - FlashPhotography",
+      "classification": "useful",
+      "region": "Thuintir",
+      "class": "TalismanItemData",
+      "talismanCategory": "shared",
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "b0634db4-2c0e-46e2-91b5-39ff65859da0"
+      ],
+      "id": 12700158,
+      "quantity": 1
+    },
+    {
+      "name": "Talisman - Human - FriendlyFace",
+      "classification": "useful",
+      "region": "Thuintir",
+      "class": "TalismanItemData",
+      "talismanCategory": "shared",
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "78aa3db7-a62a-4acd-b213-c62f5900d085"
+      ],
+      "id": 12700159,
+      "quantity": 1
+    },
+    {
+      "name": "Talisman - Human - Guardian",
+      "classification": "progression",
+      "region": "Shiverbeaks",
+      "class": "TalismanItemData",
+      "talismanCategory": "shared",
+      "baseRewardForRandomizer": true,
+      "guids": [
+        "ff6051c9-85dc-4bf9-989b-d8e4c666441d"
+      ],
+      "id": 12700160,
+      "quantity": 1
+    },
+    {
+      "name": "Talisman - Human - Health Extra",
+      "classification": "useful",
+      "region": "Lokitana",
+      "class": "TalismanItemData",
+      "talismanCategory": "shared",
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "1196d995-0ebe-43ca-b667-91912777b737"
+      ],
+      "id": 12700161,
+      "quantity": 1
+    },
+    {
+      "name": "Talisman - Human - Health One",
+      "classification": "useful",
+      "region": "Lokitana",
+      "class": "TalismanItemData",
+      "talismanCategory": "shared",
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "a2f088e4-3de1-4e45-8127-1b17111bdcc9"
+      ],
+      "id": 12700162,
+      "quantity": 1
+    },
+    {
+      "name": "Talisman - Human - Health Regen",
+      "classification": "progression",
+      "region": "Lokitana",
+      "class": "TalismanItemData",
+      "talismanCategory": "shared",
+      "baseRewardForRandomizer": true,
+      "guids": [
+        "2cae2789-297c-445e-bc51-ec104a6e8aaf"
+      ],
+      "id": 12700163,
+      "quantity": 1
+    },
+    {
+      "name": "Talisman - Human - Infernal Engine",
+      "classification": "progression",
+      "region": "Lokitana",
+      "class": "TalismanItemData",
+      "talismanCategory": "shared",
+      "baseRewardForRandomizer": true,
+      "guids": [
+        "4c7225f6-a6d5-44c8-a3d0-3c313d427fbb"
+      ],
+      "id": 12700164,
+      "quantity": 1
+    },
+    {
+      "name": "Talisman - Human - Missing Slot",
+      "classification": "useful",
+      "region": "Lokitana",
+      "class": "TalismanItemData",
+      "talismanCategory": "shared",
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "11ac5032-f123-4571-b4ec-a33e583a4665"
+      ],
+      "id": 12700165,
+      "quantity": 1
+    },
+    {
+      "name": "Talisman - Human - Parachute",
+      "classification": "progression",
+      "region": "Lokitana",
+      "class": "TalismanItemData",
+      "talismanCategory": "shared",
+      "baseRewardForRandomizer": true,
+      "guids": [
+        "06942373-f678-473b-8681-d0681871e68f"
+      ],
+      "id": 12700166,
+      "quantity": 1
+    },
+    {
+      "name": "Talisman - Human - Pixelizer",
+      "classification": "useful",
+      "region": "Shiverbeaks",
+      "class": "TalismanItemData",
+      "talismanCategory": "shared",
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "b033db40-8259-4448-be72-bd25e13da53f"
+      ],
+      "id": 12700167,
+      "quantity": 1
+    },
+    {
+      "name": "Talisman - Human - Rollerskates",
+      "classification": "progression",
+      "region": "Shiverbeaks",
+      "class": "TalismanItemData",
+      "talismanCategory": "shared",
+      "baseRewardForRandomizer": true,
+      "guids": [
+        "fde08a85-5d7c-4781-9bfa-97428693f0cb"
+      ],
+      "id": 12700168,
+      "quantity": 1
+    },
+    {
+      "name": "Talisman - Human - StickyFeet",
+      "classification": "progression",
+      "region": "Thuintir",
+      "class": "TalismanItemData",
+      "talismanCategory": "shared",
+      "baseRewardForRandomizer": true,
+      "guids": [
+        "a44b58c2-3df6-4c63-85e3-4990d78a31fd"
+      ],
+      "id": 12700169,
+      "quantity": 1
+    },
+    {
+      "name": "Talisman - Human - Walk Air",
+      "classification": "progression",
+      "region": "Shiverbeaks",
+      "class": "TalismanItemData",
+      "talismanCategory": "shared",
+      "baseRewardForRandomizer": true,
+      "guids": [
+        "baf8a77f-200a-452c-9dca-03ddead239b5"
+      ],
+      "id": 12700170,
+      "quantity": 1
+    },
+    {
+      "name": "Talisman - Human - Walk Ice",
+      "classification": "progression",
+      "region": "Lokitana",
+      "class": "TalismanItemData",
+      "talismanCategory": "shared",
+      "baseRewardForRandomizer": true,
+      "guids": [
+        "ff7217ba-4888-4e73-b792-10d54b95bcd3"
+      ],
+      "id": 12700171,
+      "quantity": 1
+    },
+    {
+      "name": "Talisman - Human - Wall Cling",
+      "classification": "progression",
+      "region": "Lokitana",
+      "class": "TalismanItemData",
+      "talismanCategory": "shared",
+      "baseRewardForRandomizer": true,
+      "guids": [
+        "3440f97b-c603-4f59-97be-be0330c9e124"
+      ],
+      "id": 12700172,
+      "quantity": 1
+    },
+    {
+      "name": "Talisman - Jump  - No Jump",
+      "classification": "useful",
+      "region": "Thuintir",
+      "class": "TalismanItemData",
+      "talismanCategory": "shared",
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "aad17215-8179-47d3-8643-453d81d371a6"
+      ],
+      "id": 12700173,
+      "quantity": 1
+    },
+    {
+      "name": "Talisman - Jump - Crouch Jump",
+      "classification": "progression",
+      "region": "Thuintir",
+      "class": "TalismanItemData",
+      "talismanCategory": "Jump",
+      "baseRewardForRandomizer": true,
+      "guids": [
+        "5253040d-4006-41ee-a3c3-d8002f65803d"
+      ],
+      "id": 12700174,
+      "quantity": 1
+    },
+    {
+      "name": "Talisman - Jump - Endless Jump",
+      "classification": "progression",
+      "region": "Thuintir",
+      "class": "TalismanItemData",
+      "talismanCategory": "Jump",
+      "baseRewardForRandomizer": true,
+      "guids": [
+        "75f64bec-1fed-4250-b698-5ac7375e2697"
+      ],
+      "id": 12700175,
+      "quantity": 1
+    },
+    {
+      "name": "Talisman - Jump - Gravity Low",
+      "classification": "progression",
+      "region": "Lokitana",
+      "class": "TalismanItemData",
+      "talismanCategory": "shared",
+      "baseRewardForRandomizer": true,
+      "guids": [
+        "18ca7078-1f40-46f8-871b-3ff80be55a6f"
+      ],
+      "id": 12700176,
+      "quantity": 1
+    },
+    {
+      "name": "Talisman - Jump - High Bounce",
+      "classification": "progression",
+      "region": "Lokitana",
+      "class": "TalismanItemData",
+      "talismanCategory": "shared",
+      "baseRewardForRandomizer": true,
+      "guids": [
+        "318d1cb6-d12f-4d25-bb26-81f774db1f77"
+      ],
+      "id": 12700177,
+      "quantity": 1
+    },
+    {
+      "name": "Talisman - Jump - Mega Dribble",
+      "classification": "progression",
+      "region": "Lokitana",
+      "class": "TalismanItemData",
+      "talismanCategory": "Jump",
+      "baseRewardForRandomizer": true,
+      "guids": [
+        "78faf300-9ac6-4fe1-825f-0754be6deeaa"
+      ],
+      "id": 12700178,
+      "quantity": 1
+    },
+    {
+      "name": "Talisman - Jump - NinjaSkid",
+      "classification": "progression",
+      "region": "Thuintir",
+      "class": "TalismanItemData",
+      "talismanCategory": "Jump",
+      "baseRewardForRandomizer": true,
+      "guids": [
+        "92402eff-1e32-4609-8933-0c87a70b1b4b"
+      ],
+      "id": 12700179,
+      "quantity": 1
+    },
+    {
+      "name": "Talisman - Jump - Relaxed Triple",
+      "classification": "useful",
+      "region": "Thuintir",
+      "class": "TalismanItemData",
+      "talismanCategory": "Jump",
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "8a68323d-2910-4bb6-84e0-dcb30b527c1a"
+      ],
+      "id": 12700180,
+      "quantity": 1
+    },
+    {
+      "name": "Talisman - Jump - Timed Triple",
+      "classification": "progression",
+      "region": "Thuintir",
+      "class": "TalismanItemData",
+      "talismanCategory": "Jump",
+      "baseRewardForRandomizer": true,
+      "guids": [
+        "2dd2c6bc-3b40-4a6c-b89d-538790bf58ee"
+      ],
+      "id": 12700181,
+      "quantity": 1
+    },
+    {
+      "name": "Talisman - Jump - Triple Twist",
+      "classification": "useful",
+      "region": "Shiverbeaks",
+      "class": "TalismanItemData",
+      "talismanCategory": "Jump",
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "6aa21478-5804-48fa-a18c-6ed99622af25"
+      ],
+      "id": 12700182,
+      "quantity": 1
+    },
+    {
+      "name": "Talisman - Jump - Twirl Jump",
+      "classification": "progression",
+      "region": "Shiverbeaks",
+      "class": "TalismanItemData",
+      "talismanCategory": "Jump",
+      "baseRewardForRandomizer": true,
+      "guids": [
+        "ddba437f-e131-46d9-bcfc-ec1d9ed2707a"
+      ],
+      "id": 12700183,
+      "quantity": 1
+    },
+    {
+      "name": "Talisman - Snake - Double Jump",
+      "classification": "progression",
+      "region": "Shiverbeaks",
+      "class": "TalismanItemData",
+      "talismanCategory": "Snake",
+      "baseRewardForRandomizer": true,
+      "guids": [
+        "250a56da-bbf0-4834-8735-f2e167b80ca1"
+      ],
+      "id": 12700184,
+      "quantity": 1
+    },
+    {
+      "name": "Talisman - Snake - High Jump",
+      "classification": "progression",
+      "region": "Lokitana",
+      "class": "TalismanItemData",
+      "talismanCategory": "Snake",
+      "baseRewardForRandomizer": true,
+      "guids": [
+        "303b557a-528e-4df0-928c-9255bc59d15d"
+      ],
+      "id": 12700185,
+      "quantity": 1
+    },
+    {
+      "name": "Talisman - Snake - Hop",
+      "classification": "useful",
+      "region": "Lokitana",
+      "class": "TalismanItemData",
+      "talismanCategory": "Snake",
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "8bb7ad0d-bbe0-431d-b5e6-4f88d7fe08f4"
+      ],
+      "id": 12700186,
+      "quantity": 1
+    },
+    {
+      "name": "Talisman - Snake - Optica",
+      "classification": "useful",
+      "region": "Thuintir",
+      "class": "TalismanItemData",
+      "talismanCategory": "Snake",
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "fca43057-a493-443c-9676-18132d23af64"
+      ],
+      "id": 12700187,
+      "quantity": 1
+    },
+    {
+      "name": "Talisman - Snake - Snake Cling",
+      "classification": "progression",
+      "region": "Thuintir",
+      "class": "TalismanItemData",
+      "talismanCategory": "Snake",
+      "baseRewardForRandomizer": true,
+      "guids": [
+        "cbab10be-4455-445c-9d66-eb24d16391d2"
+      ],
+      "id": 12700188,
+      "quantity": 1
+    },
+    {
+      "name": "Talisman - Snake - Water Boost",
+      "classification": "useful",
+      "region": "Lokitana",
+      "class": "TalismanItemData",
+      "talismanCategory": "Snake",
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "b76ddefd-ef3a-492b-af27-38990dbaab8f"
+      ],
+      "id": 12700189,
+      "quantity": 1
+    },
+    {
+      "name": "Talisman - Snake - Water Drift",
+      "classification": "useful",
+      "region": "Lokitana",
+      "class": "TalismanItemData",
+      "talismanCategory": "Snake",
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "64f49093-017a-4ae0-8b34-3d6f0f5a4915"
+      ],
+      "id": 12700190,
+      "quantity": 1
+    },
+    {
+      "name": "Talisman - Spin - Drill Helicopter",
+      "classification": "progression",
+      "region": "Lokitana",
+      "class": "TalismanItemData",
+      "talismanCategory": "Spin",
+      "baseRewardForRandomizer": true,
+      "guids": [
+        "21cbd499-a5d0-414d-8580-f499b316202f"
+      ],
+      "id": 12700191,
+      "quantity": 1
+    },
+    {
+      "name": "Talisman - Spin - Drill High Jump",
+      "classification": "progression",
+      "region": "Lokitana",
+      "class": "TalismanItemData",
+      "talismanCategory": "Spin",
+      "baseRewardForRandomizer": true,
+      "guids": [
+        "1792b3a9-4b42-40d5-af6e-6760299a17f5"
+      ],
+      "id": 12700192,
+      "quantity": 1
+    },
+    {
+      "name": "Talisman - Spin - Longer",
+      "classification": "useful",
+      "region": "Lokitana",
+      "class": "TalismanItemData",
+      "talismanCategory": "Spin",
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "d4cf2cc8-b268-4188-bb59-a8133a50d7f4"
+      ],
+      "id": 12700193,
+      "quantity": 1
+    },
+    {
+      "name": "Talisman - Spin - Optica",
+      "classification": "useful",
+      "region": "Shiverbeaks",
+      "class": "TalismanItemData",
+      "talismanCategory": "Spin",
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "bab806c7-7d0e-4b04-af17-80d00d06eb35"
+      ],
+      "id": 12700194,
+      "quantity": 1
+    },
+    {
+      "name": "Talisman - Spin - Rev up",
+      "classification": "progression",
+      "region": "Thuintir",
+      "class": "TalismanItemData",
+      "talismanCategory": "Spin",
+      "baseRewardForRandomizer": true,
+      "guids": [
+        "6c757911-c7f0-43e2-89bb-a128f5deaa1f"
+      ],
+      "id": 12700195,
+      "quantity": 1
+    },
+    {
+      "name": "Talisman - Spin - Spincopter",
+      "classification": "useful",
+      "region": "Lokitana",
+      "class": "TalismanItemData",
+      "talismanCategory": "Spin",
+      "baseRewardForRandomizer": false,
+      "guids": [
+        "0ca65e34-a765-4688-a824-ae1a506214d8"
+      ],
+      "id": 12700196,
+      "quantity": 1
+    },
+    {
+      "name": "Talisman - Spin - Updraft",
+      "classification": "progression",
+      "region": "Lokitana",
+      "class": "TalismanItemData",
+      "talismanCategory": "Spin",
+      "baseRewardForRandomizer": true,
+      "guids": [
+        "9ca9ad76-615a-4654-8565-4fd92034bdd0"
+      ],
+      "id": 12700197,
+      "quantity": 1
+    },
+    {
+      "name": "Talisman - Spin - Whirlwind",
+      "classification": "progression",
+      "region": "Lokitana",
+      "class": "TalismanItemData",
+      "talismanCategory": "Spin",
+      "baseRewardForRandomizer": true,
+      "guids": [
+        "e735f417-d115-4c4e-8982-62fd5e8b4834"
+      ],
+      "id": 12700198,
+      "quantity": 1
+    },
+    {
+      "name": "TalismanItemSlotDataJester",
+      "classification": "progression",
+      "region": "Lokitana",
+      "class": "TalismanItemSlotData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": true,
+      "guids": [
+        "c07ae6d0-7fa5-4486-a987-f0877945c697"
+      ],
+      "id": 12700199,
+      "quantity": 1
+    },
+    {
+      "name": "TalismanItemSlotDataRoc",
+      "classification": "progression",
+      "region": "Thuintir",
+      "class": "TalismanItemSlotData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": true,
+      "guids": [
+        "f8d84de9-b4fd-4946-ac04-d2f518a8e789"
+      ],
+      "id": 12700200,
+      "quantity": 1
+    },
+    {
+      "name": "TalismanItemSlotDataTridentarius",
+      "classification": "progression",
+      "region": "Shiverbeaks",
+      "class": "TalismanItemSlotData",
+      "talismanCategory": null,
+      "baseRewardForRandomizer": true,
+      "guids": [
+        "3a38dd60-83e9-4810-b4a4-a33a11df3d6f"
+      ],
+      "id": 12700201,
+      "quantity": 1
+    }
+  ]
+}

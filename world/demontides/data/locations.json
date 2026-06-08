@@ -1,0 +1,1853 @@
+{
+  "base_id": 12701000,
+  "locations": [
+    {
+      "id": 12701000,
+      "guid": "0049b9d1-12ae-4412-8f80-066e7092f1d8",
+      "name": "Level_Golden_10_Cyclone_GoldenGear1",
+      "region": "Thuintir",
+      "originalItemClass": "GearItemData"
+    },
+    {
+      "id": 12701001,
+      "guid": "00689cad-ebbb-4585-8334-7d5c1eaeba3d",
+      "name": "Level_Golden_15_GearserkerMine_GoldenGear1",
+      "region": "Thuintir",
+      "originalItemClass": "GearItemData"
+    },
+    {
+      "id": 12701002,
+      "guid": "03b09f03-519a-4d12-b335-69a61af2244e",
+      "name": "Beebz Body Gearserker Variant",
+      "region": "Shiverbeaks",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701003,
+      "guid": "06942373-f678-473b-8681-d0681871e68f",
+      "name": "Talisman - Human - Parachute",
+      "region": "Lokitana",
+      "originalItemClass": "TalismanItemData"
+    },
+    {
+      "id": 12701004,
+      "guid": "06958afb-4036-4701-b991-ec41e4108371",
+      "name": "Beebz Mask Trashbin Happy",
+      "region": "Lokitana",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701005,
+      "guid": "078d22e1-5e11-4039-a91d-2e70fcef06c6",
+      "name": "Beebz Mask Ski",
+      "region": "Shiverbeaks",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701006,
+      "guid": "07dbd5e0-2f18-4243-b74a-e6ed840012ab",
+      "name": "Talisman - Human - EyetemFinder",
+      "region": "Shiverbeaks",
+      "originalItemClass": "TalismanItemData"
+    },
+    {
+      "id": 12701007,
+      "guid": "0822f429-0f7b-4acf-99f9-0d251d6b0821",
+      "name": "Level_Frigid_7_Optica2_GoldenGear1",
+      "region": "Shiverbeaks",
+      "originalItemClass": "GearItemData"
+    },
+    {
+      "id": 12701008,
+      "guid": "08b66d68-f353-4f10-a770-57c61afb7521",
+      "name": "Beebz Head Summer Fit Variant",
+      "region": "Lokitana",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701009,
+      "guid": "0ae57d84-0065-482f-9dcb-5fe857e44949",
+      "name": "Beebz Body Gamer Variant Crosscode",
+      "region": "Thuintir",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701010,
+      "guid": "0ba0db7a-ab8e-44dc-8dd6-5c56f1a7d85d",
+      "name": "Talisman - Human - DroneMode",
+      "region": "Lokitana",
+      "originalItemClass": "TalismanItemData"
+    },
+    {
+      "id": 12701011,
+      "guid": "0c07a885-c6b2-47ed-91be-9005907e7135",
+      "name": "Level_Frigid_4_Snowstorm_GoldenGear1",
+      "region": "Shiverbeaks",
+      "originalItemClass": "GearItemData"
+    },
+    {
+      "id": 12701012,
+      "guid": "0ca65e34-a765-4688-a824-ae1a506214d8",
+      "name": "Talisman - Spin - Spincopter",
+      "region": "Lokitana",
+      "originalItemClass": "TalismanItemData"
+    },
+    {
+      "id": 12701013,
+      "guid": "0cf41f9c-c145-470d-acbc-e35faa54d517",
+      "name": "Beebz Body Gamer Variant GearGrit",
+      "region": "Thuintir",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701014,
+      "guid": "0d1aa9fe-03a6-4896-899d-8b8e5ecf0058",
+      "name": "Beebz Body Gamer Variant Tako",
+      "region": "Thuintir",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701015,
+      "guid": "0db3c2ac-980d-4c6a-a88c-dbedf7dee9f5",
+      "name": "Beebz Head Vindra",
+      "region": "Thuintir",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701016,
+      "guid": "0ebe45b0-fa09-4fb6-aef3-691c2a71de21",
+      "name": "Beebz Head Witch",
+      "region": "Lokitana",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701017,
+      "guid": "0f653d33-e14d-487f-8fb3-8f894dba7f60",
+      "name": "Talisman - Attack - Knee Angle",
+      "region": "Shiverbeaks",
+      "originalItemClass": "TalismanItemData"
+    },
+    {
+      "id": 12701018,
+      "guid": "11374b2a-75a1-4c6f-8554-bb615a653a9b",
+      "name": "Beebz Mask Trashbin",
+      "region": "Lokitana",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701019,
+      "guid": "1196d995-0ebe-43ca-b667-91912777b737",
+      "name": "Talisman - Human - Health Extra",
+      "region": "Lokitana",
+      "originalItemClass": "TalismanItemData"
+    },
+    {
+      "id": 12701020,
+      "guid": "11ac5032-f123-4571-b4ec-a33e583a4665",
+      "name": "Talisman - Human - Missing Slot",
+      "region": "Lokitana",
+      "originalItemClass": "TalismanItemData"
+    },
+    {
+      "id": 12701021,
+      "guid": "13c9705e-3b34-40f8-bc03-f208a48269d9",
+      "name": "Level_Frigid_13_Volcano2_GoldenGear1",
+      "region": "Shiverbeaks",
+      "originalItemClass": "GearItemData"
+    },
+    {
+      "id": 12701022,
+      "guid": "14fd0074-cf85-4a2c-86fd-c0790a1a8877",
+      "name": "Level_Frigid_3_Tundra1_GoldenGear1",
+      "region": "Shiverbeaks",
+      "originalItemClass": "GearItemData"
+    },
+    {
+      "id": 12701023,
+      "guid": "16092aab-8f8f-412e-8099-8956d62596e7",
+      "name": "Beebz Mask Wood",
+      "region": "Lokitana",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701024,
+      "guid": "1792b3a9-4b42-40d5-af6e-6760299a17f5",
+      "name": "Talisman - Spin - Drill High Jump",
+      "region": "Lokitana",
+      "originalItemClass": "TalismanItemData"
+    },
+    {
+      "id": 12701025,
+      "guid": "17f6edf5-7dd5-4ae4-94a4-4bf8fc1f04ba",
+      "name": "Level_Ruins_3_RadioTowers_GoldenGear1",
+      "region": "Lokitana",
+      "originalItemClass": "GearItemData"
+    },
+    {
+      "id": 12701026,
+      "guid": "18ca7078-1f40-46f8-871b-3ff80be55a6f",
+      "name": "Talisman - Jump - Gravity Low",
+      "region": "Lokitana",
+      "originalItemClass": "TalismanItemData"
+    },
+    {
+      "id": 12701027,
+      "guid": "18e7875c-28d3-4f50-840d-a6f2a8d876fa",
+      "name": "Beebz Head Drip",
+      "region": "Lokitana",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701028,
+      "guid": "196b8972-6107-4594-b7f1-6328542a875f",
+      "name": "Beebz Head Kappernian Variant 3",
+      "region": "Thuintir",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701029,
+      "guid": "1be75086-c333-4900-8ca3-c522698684ae",
+      "name": "Beebz Head Gamer Variant BBU",
+      "region": "Thuintir",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701030,
+      "guid": "1d8f69a7-94eb-4ec1-8be7-12c9e7b5daa4",
+      "name": "Level_Ruins_2_Outpost_GoldenGear1",
+      "region": "Lokitana",
+      "originalItemClass": "GearItemData"
+    },
+    {
+      "id": 12701031,
+      "guid": "1debf6f2-4423-4569-848c-73aec1231e14",
+      "name": "Beebz Body Knight",
+      "region": "Thuintir",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701032,
+      "guid": "1ff4f50f-ac20-424f-a6e3-18f8c0c99f71",
+      "name": "Beebz Body Witch Variant",
+      "region": "Lokitana",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701033,
+      "guid": "20a6ef19-0bbf-4bd9-b33a-c7fb4bdd108b",
+      "name": "Beebz Head Chum Variant",
+      "region": "Lokitana",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701034,
+      "guid": "21cbd499-a5d0-414d-8580-f499b316202f",
+      "name": "Talisman - Spin - Drill Helicopter",
+      "region": "Lokitana",
+      "originalItemClass": "TalismanItemData"
+    },
+    {
+      "id": 12701035,
+      "guid": "21d1cb9e-8dae-49bb-bd34-c829d7c4a9c6",
+      "name": "Level_Ruins_8_SunkenNeighborhood_GoldenGear1",
+      "region": "Lokitana",
+      "originalItemClass": "GearItemData"
+    },
+    {
+      "id": 12701036,
+      "guid": "21fc2f87-9f40-4252-9aaf-86838097733f",
+      "name": "Beebz Head Yakuza Variant",
+      "region": "Lokitana",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701037,
+      "guid": "2289bcbb-909d-455d-aacc-6f9418834441",
+      "name": "Beebz Head Pirate Variant",
+      "region": "Lokitana",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701038,
+      "guid": "2315f397-fe9f-46aa-995e-a828946d12bb",
+      "name": "Beebz Body Yakuza Variant",
+      "region": "Lokitana",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701039,
+      "guid": "2401aad5-d918-4bc6-9a7c-831866e81e0e",
+      "name": "Beebz Head Barbarian",
+      "region": "Thuintir",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701040,
+      "guid": "24a46372-b12e-428d-8b1e-ac13478d46d6",
+      "name": "Talisman - Attack - Speed Boost",
+      "region": "Shiverbeaks",
+      "originalItemClass": "TalismanItemData"
+    },
+    {
+      "id": 12701041,
+      "guid": "250a56da-bbf0-4834-8735-f2e167b80ca1",
+      "name": "Talisman - Snake - Double Jump",
+      "region": "Shiverbeaks",
+      "originalItemClass": "TalismanItemData"
+    },
+    {
+      "id": 12701042,
+      "guid": "264c4191-5814-426a-8723-baf9229e85f3",
+      "name": "Beebz Head Gamer",
+      "region": "Thuintir",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701043,
+      "guid": "26728f11-9083-4055-813d-e9be1dacef44",
+      "name": "Beebz Head Scientist Variant",
+      "region": "Shiverbeaks",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701044,
+      "guid": "26843fed-51b6-48e1-b681-2805df9e3495",
+      "name": "Beebz Head Gamer Variant Crosscode",
+      "region": "Thuintir",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701045,
+      "guid": "26f8e275-851e-4f48-9e1c-41b2dd7b0ec2",
+      "name": "Beebz Head Arctic",
+      "region": "Shiverbeaks",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701046,
+      "guid": "2700e2dc-3630-4d3c-a06b-84879328fe79",
+      "name": "Level_Ruins_9_JesterMinery_GoldenGear1",
+      "region": "Lokitana",
+      "originalItemClass": "GearItemData"
+    },
+    {
+      "id": 12701047,
+      "guid": "27275d80-1738-444e-923e-226229f53246",
+      "name": "Beebz Head Pirate",
+      "region": "Lokitana",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701048,
+      "guid": "2ac917d4-3d30-4e82-8a6b-30e6bb4da2bd",
+      "name": "Talisman - Attack - Rocket",
+      "region": "Lokitana",
+      "originalItemClass": "TalismanItemData"
+    },
+    {
+      "id": 12701049,
+      "guid": "2b1c40ee-17e8-475b-aa16-1445ba39e644",
+      "name": "Level_Ruins_13_JesterLeviathan_GoldenGear1",
+      "region": "Lokitana",
+      "originalItemClass": "GearItemData"
+    },
+    {
+      "id": 12701050,
+      "guid": "2b6de596-81ce-4461-a118-fbb413bbd903",
+      "name": "Beebz Head Gamer Variant AggroCrab",
+      "region": "Thuintir",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701051,
+      "guid": "2b8348a7-d1e0-48db-aea1-cee536c368e1",
+      "name": "Level_Frigid_12_Volcano1_GoldenGear1",
+      "region": "Shiverbeaks",
+      "originalItemClass": "GearItemData"
+    },
+    {
+      "id": 12701052,
+      "guid": "2bf3781c-7389-472c-b55c-9836b5070dec",
+      "name": "Beebz Body Chum",
+      "region": "Lokitana",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701053,
+      "guid": "2c0a6448-64f8-4363-8a66-c5e403f4351f",
+      "name": "Beebz Body Skeleton Variant",
+      "region": "Shiverbeaks",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701054,
+      "guid": "2cae2789-297c-445e-bc51-ec104a6e8aaf",
+      "name": "Talisman - Human - Health Regen",
+      "region": "Lokitana",
+      "originalItemClass": "TalismanItemData"
+    },
+    {
+      "id": 12701055,
+      "guid": "2dd2c6bc-3b40-4a6c-b89d-538790bf58ee",
+      "name": "Talisman - Jump - Timed Triple",
+      "region": "Thuintir",
+      "originalItemClass": "TalismanItemData"
+    },
+    {
+      "id": 12701056,
+      "guid": "2f8efa2f-08fc-467e-9958-913396f895da",
+      "name": "Beebz Body Gamer",
+      "region": "Thuintir",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701057,
+      "guid": "30097bec-19db-4483-9a44-f25ec6f5c7eb",
+      "name": "Beebz Head Kappernian Variant 1",
+      "region": "Thuintir",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701058,
+      "guid": "303b557a-528e-4df0-928c-9255bc59d15d",
+      "name": "Talisman - Snake - High Jump",
+      "region": "Lokitana",
+      "originalItemClass": "TalismanItemData"
+    },
+    {
+      "id": 12701059,
+      "guid": "30bb59b6-4d40-4e96-ac27-b3fd4d646473",
+      "name": "Beebz Body Gamer Variant Unbeatable",
+      "region": "Thuintir",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701060,
+      "guid": "318adfe0-81b7-4106-a900-6b5f328adf1b",
+      "name": "Beebz Body Gamer Variant AggroCrab",
+      "region": "Thuintir",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701061,
+      "guid": "318d1cb6-d12f-4d25-bb26-81f774db1f77",
+      "name": "Talisman - Jump - High Bounce",
+      "region": "Lokitana",
+      "originalItemClass": "TalismanItemData"
+    },
+    {
+      "id": 12701062,
+      "guid": "319c1d83-ca40-4a6f-9cd0-2ff9a5044b04",
+      "name": "Beebz Mask Space",
+      "region": "Lokitana",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701063,
+      "guid": "32b59917-8a04-418a-acf7-6ced081e4291",
+      "name": "Beebz Head Decora Variant",
+      "region": "Shiverbeaks",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701064,
+      "guid": "334aa1ad-a7bf-427d-aad5-c9b5a6851816",
+      "name": "Level_Frigid_6_FrozenJungle_GoldenGear1",
+      "region": "Shiverbeaks",
+      "originalItemClass": "GearItemData"
+    },
+    {
+      "id": 12701065,
+      "guid": "336bdd17-d416-454b-8876-9e5bdecf951c",
+      "name": "Beebz Head Barbarian Variant",
+      "region": "Thuintir",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701066,
+      "guid": "3393924c-aff2-4519-8100-4e5e3abddcde",
+      "name": "Beebz Body Vindra Variant",
+      "region": "Thuintir",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701067,
+      "guid": "3424cce8-4c3f-4d1b-9eb5-4d3c25ea728f",
+      "name": "Beebz Body Gamer Variant DT1",
+      "region": "Thuintir",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701068,
+      "guid": "3440f97b-c603-4f59-97be-be0330c9e124",
+      "name": "Talisman - Human - Wall Cling",
+      "region": "Lokitana",
+      "originalItemClass": "TalismanItemData"
+    },
+    {
+      "id": 12701069,
+      "guid": "348e0f78-6b6d-497c-9013-ed2e6500ec9d",
+      "name": "Level_Frigid_15_LaserChallenge_GoldenGear1",
+      "region": "Shiverbeaks",
+      "originalItemClass": "GearItemData"
+    },
+    {
+      "id": 12701070,
+      "guid": "35a7090d-7c47-4355-9485-e71d8b2afc8d",
+      "name": "Beebz Mask Wood Punk",
+      "region": "Lokitana",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701071,
+      "guid": "36497a64-e67d-4617-bac3-7ee8c84f45f7",
+      "name": "Beebz Head Gamer Variant Unbeatable",
+      "region": "Thuintir",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701072,
+      "guid": "36e4dbc2-db08-4cfc-9e2c-bc17d0aeb4be",
+      "name": "Beebz Mask Ski Rave",
+      "region": "Shiverbeaks",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701073,
+      "guid": "38ea4abc-ff55-437e-b23a-94f2bbc3c990",
+      "name": "Beebz Head Luci Glasses Variant",
+      "region": "Thuintir",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701074,
+      "guid": "3a38dd60-83e9-4810-b4a4-a33a11df3d6f",
+      "name": "TalismanItemSlotDataTridentarius",
+      "region": "Shiverbeaks",
+      "originalItemClass": "TalismanItemSlotData"
+    },
+    {
+      "id": 12701075,
+      "guid": "3dd72d8f-b8cc-4d88-9cb1-39e3dcc61702",
+      "name": "Beebz Head Gamer Variant Skellboy",
+      "region": "Thuintir",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701076,
+      "guid": "3eb7f4a9-ebcd-436f-97be-e275b642e692",
+      "name": "Beebz Mask Bag Cereal",
+      "region": "Thuintir",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701077,
+      "guid": "3ee83d0b-0e99-4309-81bc-e4504bb7b6ac",
+      "name": "Beebz Body Vindra",
+      "region": "Thuintir",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701078,
+      "guid": "3f6c2fe5-2f1a-43d9-b6ca-0bc68d8e9759",
+      "name": "Beebz Body Pirate",
+      "region": "Lokitana",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701079,
+      "guid": "416887b3-969b-40ca-a619-2c52663a4db4",
+      "name": "Beebz Body Chum Variant",
+      "region": "Lokitana",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701080,
+      "guid": "44783850-0201-4bc6-966a-395e5eba92fe",
+      "name": "Level_Golden_6_ModernRuins_GoldenGear1",
+      "region": "Thuintir",
+      "originalItemClass": "GearItemData"
+    },
+    {
+      "id": 12701081,
+      "guid": "44bbb89a-64e2-43a9-8a97-d9320d8b8e52",
+      "name": "Level_Frigid_2_Glacier1_GoldenGear1",
+      "region": "Shiverbeaks",
+      "originalItemClass": "GearItemData"
+    },
+    {
+      "id": 12701082,
+      "guid": "453a355d-3a6b-450a-b152-7de0843782ca",
+      "name": "Talisman - Bat - Cannonbat",
+      "region": "Shiverbeaks",
+      "originalItemClass": "TalismanItemData"
+    },
+    {
+      "id": 12701083,
+      "guid": "45af9fdf-c72a-4a80-b118-0ee021aae442",
+      "name": "Beebz Head Rain Variant 2",
+      "region": "Shiverbeaks",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701084,
+      "guid": "47129810-6b62-4aaf-b73d-b222096a2f8c",
+      "name": "Talisman - Attack - RicochetBeast",
+      "region": "Thuintir",
+      "originalItemClass": "TalismanItemData"
+    },
+    {
+      "id": 12701085,
+      "guid": "4777bcc4-4bc4-483a-8d4d-a568a38208b8",
+      "name": "Level_Frigid_8_VillageRuns_GoldenGear1",
+      "region": "Shiverbeaks",
+      "originalItemClass": "GearItemData"
+    },
+    {
+      "id": 12701086,
+      "guid": "486507d8-07dc-4c99-bb9b-95fbd7b243c2",
+      "name": "Beebz Body Drip Variant",
+      "region": "Lokitana",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701087,
+      "guid": "4c7225f6-a6d5-44c8-a3d0-3c313d427fbb",
+      "name": "Talisman - Human - Infernal Engine",
+      "region": "Lokitana",
+      "originalItemClass": "TalismanItemData"
+    },
+    {
+      "id": 12701088,
+      "guid": "4e9a56a0-3955-46f2-be12-7756cdfd081d",
+      "name": "Beebz Head Rain Variant 1",
+      "region": "Shiverbeaks",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701089,
+      "guid": "503ebf6a-abe5-4111-aa2f-3ae9f80efb82",
+      "name": "Beebz Mask Wood Broken",
+      "region": "Lokitana",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701090,
+      "guid": "5086ba51-216b-4444-85dd-2595808c17a2",
+      "name": "Beebz Head Gamer Variant GearGrit",
+      "region": "Thuintir",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701091,
+      "guid": "50c54f53-a10f-472d-8bb8-e72d2655edca",
+      "name": "Beebz Head Gamer Variant Tako",
+      "region": "Thuintir",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701092,
+      "guid": "5253040d-4006-41ee-a3c3-d8002f65803d",
+      "name": "Talisman - Jump - Crouch Jump",
+      "region": "Thuintir",
+      "originalItemClass": "TalismanItemData"
+    },
+    {
+      "id": 12701093,
+      "guid": "52901f20-0ba1-4c21-af05-42719e23fe9f",
+      "name": "Talisman - Human - BigHeadMode",
+      "region": "Shiverbeaks",
+      "originalItemClass": "TalismanItemData"
+    },
+    {
+      "id": 12701094,
+      "guid": "53021f1e-1d8d-4367-a826-3a460eb4c259",
+      "name": "Level_Golden_3_Skullhole_GoldenGear1",
+      "region": "Thuintir",
+      "originalItemClass": "GearItemData"
+    },
+    {
+      "id": 12701095,
+      "guid": "530ec2af-5124-4b17-b2c0-9b3cf90c1a61",
+      "name": "Beebz Mask Demon Fish",
+      "region": "Thuintir",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701096,
+      "guid": "5313c248-bf3d-4410-b26e-791acfee2f44",
+      "name": "Talisman - Bat - BBall",
+      "region": "Shiverbeaks",
+      "originalItemClass": "TalismanItemData"
+    },
+    {
+      "id": 12701097,
+      "guid": "54ed1036-b146-4561-a8a6-c087dd8fddcb",
+      "name": "Level_Frigid_1_Tridentarius_GoldenGear1",
+      "region": "Shiverbeaks",
+      "originalItemClass": "GearItemData"
+    },
+    {
+      "id": 12701098,
+      "guid": "556088bb-1906-4d31-bd86-768552d1280e",
+      "name": "Level_Frigid_10_Glacier2_GoldenGear1",
+      "region": "Shiverbeaks",
+      "originalItemClass": "GearItemData"
+    },
+    {
+      "id": 12701099,
+      "guid": "58b8d9f7-6297-4277-aa16-2c5f514a5c75",
+      "name": "Beebz Head Drip Variant",
+      "region": "Lokitana",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701100,
+      "guid": "59cf2c16-0346-4540-b408-aff1ce5b0b3e",
+      "name": "Beebz Head Chum",
+      "region": "Lokitana",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701101,
+      "guid": "5a36643b-79c6-43ec-8abc-1ef6a1309f27",
+      "name": "Talisman - Bat - Cannonball Leap",
+      "region": "Lokitana",
+      "originalItemClass": "TalismanItemData"
+    },
+    {
+      "id": 12701102,
+      "guid": "5aacc57e-fecb-4a1c-9f89-56dd2588c969",
+      "name": "Beebz Head Roc",
+      "region": "Thuintir",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701103,
+      "guid": "5ac57940-639a-4a9a-8fef-a7cff1f56ab1",
+      "name": "Beebz Body Barbarian Variant",
+      "region": "Thuintir",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701104,
+      "guid": "5e8bc06f-7d90-422e-8ab0-3e6477aaaa02",
+      "name": "Level_Golden_11_BirdGaol_GoldenGear1",
+      "region": "Thuintir",
+      "originalItemClass": "GearItemData"
+    },
+    {
+      "id": 12701105,
+      "guid": "622fa204-cfd6-457b-b35c-a0e938834072",
+      "name": "Beebz Mask Lamp",
+      "region": "Shiverbeaks",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701106,
+      "guid": "63503175-df3a-42af-b7fc-44a2b20179f3",
+      "name": "Talisman - Bat - Flutter",
+      "region": "Lokitana",
+      "originalItemClass": "TalismanItemData"
+    },
+    {
+      "id": 12701107,
+      "guid": "63b2b4fe-2bf9-40ce-8d40-21e6273d5578",
+      "name": "Talisman - Human - BubbleWhite",
+      "region": "Lokitana",
+      "originalItemClass": "TalismanItemData"
+    },
+    {
+      "id": 12701108,
+      "guid": "642593d8-1bb5-4189-9090-0cfa06f3dc68",
+      "name": "Beebz Body DK Space",
+      "region": "Thuintir",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701109,
+      "guid": "64f49093-017a-4ae0-8b34-3d6f0f5a4915",
+      "name": "Talisman - Snake - Water Drift",
+      "region": "Lokitana",
+      "originalItemClass": "TalismanItemData"
+    },
+    {
+      "id": 12701110,
+      "guid": "662b3c70-d3c0-43a9-9427-52c05ea7a68e",
+      "name": "Beebz Head Kappernian Variant 2",
+      "region": "Thuintir",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701111,
+      "guid": "663bfa0d-fe7c-4615-b8f1-41b1189e83c8",
+      "name": "Beebz Mask Wood Halloween",
+      "region": "Lokitana",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701112,
+      "guid": "670856cc-796d-42ca-94eb-3b254a7f5d44",
+      "name": "Beebz Body Kappernian Variant 2",
+      "region": "Thuintir",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701113,
+      "guid": "6aa21478-5804-48fa-a18c-6ed99622af25",
+      "name": "Talisman - Jump - Triple Twist",
+      "region": "Shiverbeaks",
+      "originalItemClass": "TalismanItemData"
+    },
+    {
+      "id": 12701114,
+      "guid": "6abd7a10-cfc2-4748-932f-e1a0b64b9edb",
+      "name": "Beebz Body Skeleton",
+      "region": "Shiverbeaks",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701115,
+      "guid": "6af19221-0931-4bcc-b416-63aaa7c460e0",
+      "name": "Talisman - Attack - Wall Runner",
+      "region": "Lokitana",
+      "originalItemClass": "TalismanItemData"
+    },
+    {
+      "id": 12701116,
+      "guid": "6b46484b-3c4b-4f1f-932c-8a7e981cfc10",
+      "name": "Beebz Body Summer Fit Variant",
+      "region": "Lokitana",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701117,
+      "guid": "6c757911-c7f0-43e2-89bb-a128f5deaa1f",
+      "name": "Talisman - Spin - Rev up",
+      "region": "Thuintir",
+      "originalItemClass": "TalismanItemData"
+    },
+    {
+      "id": 12701118,
+      "guid": "6cd18dd2-42ed-4c7f-bc11-d9ecd07a6671",
+      "name": "Talisman - Attack - Boost Hand",
+      "region": "Thuintir",
+      "originalItemClass": "TalismanItemData"
+    },
+    {
+      "id": 12701119,
+      "guid": "6e36ea2f-ce4a-483b-a811-d8414701b727",
+      "name": "Beebz Head Knight Variant",
+      "region": "Thuintir",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701120,
+      "guid": "6e7d471e-5dff-48a8-8f67-9889015dd279",
+      "name": "Beebz Mask Bag",
+      "region": "Thuintir",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701121,
+      "guid": "70faf238-56c8-4f32-a870-b66b9d17480b",
+      "name": "Beebz Head Scientist",
+      "region": "Shiverbeaks",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701122,
+      "guid": "715dbbd1-c055-4250-8831-b9c68d765e4b",
+      "name": "Beebz Body Barbarian",
+      "region": "Thuintir",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701123,
+      "guid": "72c42b90-5ff6-4a6b-ae7d-71aef67bb536",
+      "name": "Beebz Head Knight",
+      "region": "Thuintir",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701124,
+      "guid": "743b79c3-b0a6-4beb-8f67-190a8023f461",
+      "name": "Beebz Body Gamer Variant Skellboy",
+      "region": "Thuintir",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701125,
+      "guid": "7583223d-834c-465b-84b3-0c2e50cbb37e",
+      "name": "Talisman - Bat - Optica",
+      "region": "Lokitana",
+      "originalItemClass": "TalismanItemData"
+    },
+    {
+      "id": 12701126,
+      "guid": "75ad5adc-7a13-4304-9e6b-02d9898cac0b",
+      "name": "Level_Golden_14_MushroomVillage_GoldenGear1",
+      "region": "Thuintir",
+      "originalItemClass": "GearItemData"
+    },
+    {
+      "id": 12701127,
+      "guid": "75f64bec-1fed-4250-b698-5ac7375e2697",
+      "name": "Talisman - Jump - Endless Jump",
+      "region": "Thuintir",
+      "originalItemClass": "TalismanItemData"
+    },
+    {
+      "id": 12701128,
+      "guid": "771d1538-3e0a-41d5-b6e9-d77babee52bd",
+      "name": "Level_Ruins_15_GrassyPillars_GoldenGear1",
+      "region": "Lokitana",
+      "originalItemClass": "GearItemData"
+    },
+    {
+      "id": 12701129,
+      "guid": "77ed4b86-c30d-4ab5-96a8-549dbf8e86a9",
+      "name": "Beebz Body Drip",
+      "region": "Lokitana",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701130,
+      "guid": "78aa3db7-a62a-4acd-b213-c62f5900d085",
+      "name": "Talisman - Human - FriendlyFace",
+      "region": "Thuintir",
+      "originalItemClass": "TalismanItemData"
+    },
+    {
+      "id": 12701131,
+      "guid": "78e9fcef-8312-4886-a9e5-ffbef48124a5",
+      "name": "Level_Frigid_14_Village_GoldenGear1",
+      "region": "Shiverbeaks",
+      "originalItemClass": "GearItemData"
+    },
+    {
+      "id": 12701132,
+      "guid": "78faf300-9ac6-4fe1-825f-0754be6deeaa",
+      "name": "Talisman - Jump - Mega Dribble",
+      "region": "Lokitana",
+      "originalItemClass": "TalismanItemData"
+    },
+    {
+      "id": 12701133,
+      "guid": "79df4fda-97ae-4d5d-9a0c-7b064f139624",
+      "name": "Beebz Head Skeleton Variant 2",
+      "region": "Shiverbeaks",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701134,
+      "guid": "7ac76d94-2708-410e-9989-7f475fbfcddb",
+      "name": "Beebz Head Arctic Variant",
+      "region": "Shiverbeaks",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701135,
+      "guid": "7c4f3914-e70d-48bb-b4ba-fc8d8c007894",
+      "name": "Beebz Head Luci Glasses",
+      "region": "Thuintir",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701136,
+      "guid": "7c666c19-0679-42fe-86a1-aa8caac1cee1",
+      "name": "Level_Golden_8_FloatingRuins2_GoldenGear1",
+      "region": "Thuintir",
+      "originalItemClass": "GearItemData"
+    },
+    {
+      "id": 12701137,
+      "guid": "7d363363-b59d-495f-baff-bbd189e94560",
+      "name": "Level_Golden_5_SewerRuins_GoldenGear1",
+      "region": "Thuintir",
+      "originalItemClass": "GearItemData"
+    },
+    {
+      "id": 12701138,
+      "guid": "7e684605-b55b-4ab6-943c-6663cb2739b8",
+      "name": "Beebz Head Decora",
+      "region": "Shiverbeaks",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701139,
+      "guid": "7ed33637-14ec-445c-9100-a5f4d0c1e351",
+      "name": "Beebz Head Gamer Variant Slimesan",
+      "region": "Thuintir",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701140,
+      "guid": "7f68da36-22bb-4bdf-bad3-a4c6eccaf6b2",
+      "name": "Talisman - Bat - Cannonball Momentum",
+      "region": "Lokitana",
+      "originalItemClass": "TalismanItemData"
+    },
+    {
+      "id": 12701141,
+      "guid": "80187146-8c6c-4539-902b-767fa907e75d",
+      "name": "Beebz Body Decora",
+      "region": "Shiverbeaks",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701142,
+      "guid": "803a11b2-ba52-492c-8467-895abc16d897",
+      "name": "Beebz Body Witch",
+      "region": "Lokitana",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701143,
+      "guid": "82b9dd40-d73d-46c1-aa30-92b60ce70e5d",
+      "name": "Talisman - Bat - Dash",
+      "region": "Thuintir",
+      "originalItemClass": "TalismanItemData"
+    },
+    {
+      "id": 12701144,
+      "guid": "84632968-c1ba-4a24-8924-53e2521b8dd4",
+      "name": "Beebz Body Decora Variant",
+      "region": "Shiverbeaks",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701145,
+      "guid": "8670e826-af67-47b7-a354-23ce5ff1b349",
+      "name": "Beebz Head Gearserker Variant",
+      "region": "Shiverbeaks",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701146,
+      "guid": "8a2a2c6d-25b5-4356-bc15-9cee461c3736",
+      "name": "Beebz Head Default Variant 3",
+      "region": "Lokitana",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701147,
+      "guid": "8a68323d-2910-4bb6-84e0-dcb30b527c1a",
+      "name": "Talisman - Jump - Relaxed Triple",
+      "region": "Thuintir",
+      "originalItemClass": "TalismanItemData"
+    },
+    {
+      "id": 12701148,
+      "guid": "8a7248d3-4a6c-4e9d-a06a-e3a976a8c8cc",
+      "name": "Talisman - Human - BulletTime",
+      "region": "Shiverbeaks",
+      "originalItemClass": "TalismanItemData"
+    },
+    {
+      "id": 12701149,
+      "guid": "8b1e2af4-c936-4673-85d3-8f6b84bb67a6",
+      "name": "Beebz Mask Skeleton Gold",
+      "region": "Thuintir",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701150,
+      "guid": "8b20e389-2218-49d9-9a1e-c73fcc78a4ed",
+      "name": "Beebz Head Witch Variant 1",
+      "region": "Lokitana",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701151,
+      "guid": "8bb7ad0d-bbe0-431d-b5e6-4f88d7fe08f4",
+      "name": "Talisman - Snake - Hop",
+      "region": "Lokitana",
+      "originalItemClass": "TalismanItemData"
+    },
+    {
+      "id": 12701152,
+      "guid": "8bc92076-20c7-445e-8883-83ff0e2dfc24",
+      "name": "Level_Ruins_6_VillageRuins_GoldenGear1",
+      "region": "Lokitana",
+      "originalItemClass": "GearItemData"
+    },
+    {
+      "id": 12701153,
+      "guid": "8c78eea2-dc22-47d2-a8ac-bdc9963c4f33",
+      "name": "Beebz Body Pirate Variant",
+      "region": "Lokitana",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701154,
+      "guid": "8c8f4612-a043-4623-994f-a0f0f44d6bbb",
+      "name": "Level_Ruins_14_BabyRescue_GoldenGear1",
+      "region": "Lokitana",
+      "originalItemClass": "GearItemData"
+    },
+    {
+      "id": 12701155,
+      "guid": "8da23e11-c76c-4765-8c42-3e6ae146d520",
+      "name": "Level_Golden_13_CitySewers_GoldenGear1",
+      "region": "Thuintir",
+      "originalItemClass": "GearItemData"
+    },
+    {
+      "id": 12701156,
+      "guid": "90f2078e-6c6e-4e65-a7f1-d0d5f0d32596",
+      "name": "Beebz Body Gamer Variant Grapple Dog",
+      "region": "Thuintir",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701157,
+      "guid": "91010b76-f541-421c-8726-61071a8039c3",
+      "name": "Talisman - Bat - Super BatJump",
+      "region": "Thuintir",
+      "originalItemClass": "TalismanItemData"
+    },
+    {
+      "id": 12701158,
+      "guid": "92402eff-1e32-4609-8933-0c87a70b1b4b",
+      "name": "Talisman - Jump - NinjaSkid",
+      "region": "Thuintir",
+      "originalItemClass": "TalismanItemData"
+    },
+    {
+      "id": 12701159,
+      "guid": "95dc6ddb-3e69-44eb-beed-3821028913f4",
+      "name": "Beebz Head Gamer Variant Grapple Dog",
+      "region": "Thuintir",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701160,
+      "guid": "95dd952a-ad4d-47a3-8f87-f5c1623d2e2b",
+      "name": "Beebz Body Summer Fit",
+      "region": "Lokitana",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701161,
+      "guid": "96406a3d-2246-46bc-a6b9-d052681da7d6",
+      "name": "Beebz Head Witch Variant 2",
+      "region": "Lokitana",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701162,
+      "guid": "9691e282-09e6-4c08-98fe-deeb515ea19d",
+      "name": "Level_Golden_1_Mines_GoldenGear1",
+      "region": "Thuintir",
+      "originalItemClass": "GearItemData"
+    },
+    {
+      "id": 12701163,
+      "guid": "9697324c-3bf1-4fb9-b7d3-04b3276fa370",
+      "name": "Talisman - Attack - BoostReflect",
+      "region": "Thuintir",
+      "originalItemClass": "TalismanItemData"
+    },
+    {
+      "id": 12701164,
+      "guid": "98090168-d79e-46b4-bdc0-17b8652431e8",
+      "name": "Beebz Mask Demon",
+      "region": "Thuintir",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701165,
+      "guid": "994ac5f6-7da6-438b-8874-3c39cd8238c2",
+      "name": "Beebz Body Arctic Variant",
+      "region": "Shiverbeaks",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701166,
+      "guid": "9ca9ad76-615a-4654-8565-4fd92034bdd0",
+      "name": "Talisman - Spin - Updraft",
+      "region": "Lokitana",
+      "originalItemClass": "TalismanItemData"
+    },
+    {
+      "id": 12701167,
+      "guid": "9da14250-bb10-4865-8338-fc8272fe7705",
+      "name": "Beebz Body Knight Variant",
+      "region": "Thuintir",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701168,
+      "guid": "a031acec-0dab-46e3-9145-3058b4f09e80",
+      "name": "Beebz Head Summer Fit",
+      "region": "Lokitana",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701169,
+      "guid": "a2f088e4-3de1-4e45-8127-1b17111bdcc9",
+      "name": "Talisman - Human - Health One",
+      "region": "Lokitana",
+      "originalItemClass": "TalismanItemData"
+    },
+    {
+      "id": 12701170,
+      "guid": "a380e252-3d1f-4789-83d8-3241fe632dc3",
+      "name": "Beebz Mask Skeleton Painted",
+      "region": "Thuintir",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701171,
+      "guid": "a44b58c2-3df6-4c63-85e3-4990d78a31fd",
+      "name": "Talisman - Human - StickyFeet",
+      "region": "Thuintir",
+      "originalItemClass": "TalismanItemData"
+    },
+    {
+      "id": 12701172,
+      "guid": "aa559cf0-437b-4cfa-88e1-fd3460c7f854",
+      "name": "Beebz Body Gamer Variant BBU",
+      "region": "Thuintir",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701173,
+      "guid": "aad17215-8179-47d3-8643-453d81d371a6",
+      "name": "Talisman - Jump  - No Jump",
+      "region": "Thuintir",
+      "originalItemClass": "TalismanItemData"
+    },
+    {
+      "id": 12701174,
+      "guid": "ab58ad9c-98ba-4f53-856a-7cae08b7f2b8",
+      "name": "Level_Golden_9_BrokenMushroom_GoldenGear1",
+      "region": "Thuintir",
+      "originalItemClass": "GearItemData"
+    },
+    {
+      "id": 12701175,
+      "guid": "ad65d6ea-91bf-41b1-9b74-8e84609850f1",
+      "name": "Beebz Body Default Variant",
+      "region": "Lokitana",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701176,
+      "guid": "ad94dc95-5154-4a7e-af7b-35e1780ac587",
+      "name": "Beebz Head Gamer Variant DT1",
+      "region": "Thuintir",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701177,
+      "guid": "b033db40-8259-4448-be72-bd25e13da53f",
+      "name": "Talisman - Human - Pixelizer",
+      "region": "Shiverbeaks",
+      "originalItemClass": "TalismanItemData"
+    },
+    {
+      "id": 12701178,
+      "guid": "b0634db4-2c0e-46e2-91b5-39ff65859da0",
+      "name": "Talisman - Human - FlashPhotography",
+      "region": "Thuintir",
+      "originalItemClass": "TalismanItemData"
+    },
+    {
+      "id": 12701179,
+      "guid": "b0eb2e54-23e8-4079-a89a-c01d03238487",
+      "name": "Beebz Body Default Dress Variant 1",
+      "region": "Lokitana",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701180,
+      "guid": "b2149362-2123-4789-9117-ef15e6b02fc0",
+      "name": "Beebz Mask Ski Negative",
+      "region": "Shiverbeaks",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701181,
+      "guid": "b255051f-baad-492d-a2d3-49ca639960c7",
+      "name": "Beebz Head Gearserker",
+      "region": "Shiverbeaks",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701182,
+      "guid": "b28d3611-eccd-414f-a9a7-920b71bb75ab",
+      "name": "Beebz Body Scientist Variant",
+      "region": "Shiverbeaks",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701183,
+      "guid": "b4b35b8a-e990-4e56-b706-7641708f4fb5",
+      "name": "Beebz Head Skeleton",
+      "region": "Shiverbeaks",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701184,
+      "guid": "b551f71a-dbb4-47a6-a367-7a4ae3494514",
+      "name": "Talisman - Human - CollectorSphere",
+      "region": "Lokitana",
+      "originalItemClass": "TalismanItemData"
+    },
+    {
+      "id": 12701185,
+      "guid": "b6a38925-4d67-4c93-b644-d14bd6102fb0",
+      "name": "Level_Ruins_10_HighwaySkies_GoldenGear1",
+      "region": "Lokitana",
+      "originalItemClass": "GearItemData"
+    },
+    {
+      "id": 12701186,
+      "guid": "b76ddefd-ef3a-492b-af27-38990dbaab8f",
+      "name": "Talisman - Snake - Water Boost",
+      "region": "Lokitana",
+      "originalItemClass": "TalismanItemData"
+    },
+    {
+      "id": 12701187,
+      "guid": "b79daf8a-0935-4809-a4fa-5b88432fd29e",
+      "name": "Beebz Mask Trashbin Angry",
+      "region": "Lokitana",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701188,
+      "guid": "b8182536-acf0-456c-b61b-4c2d8c825968",
+      "name": "Level_Ruins_1_GearserkerArena_GoldenGear1",
+      "region": "Lokitana",
+      "originalItemClass": "GearItemData"
+    },
+    {
+      "id": 12701189,
+      "guid": "b81e7799-1628-474d-bbf5-bca7dbaf2829",
+      "name": "Beebz Body Roc Variant",
+      "region": "Thuintir",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701190,
+      "guid": "ba2b3a6a-4e84-428f-99e3-8b5543c7865a",
+      "name": "Talisman - Human - BubbleBlue",
+      "region": "Shiverbeaks",
+      "originalItemClass": "TalismanItemData"
+    },
+    {
+      "id": 12701191,
+      "guid": "bab806c7-7d0e-4b04-af17-80d00d06eb35",
+      "name": "Talisman - Spin - Optica",
+      "region": "Shiverbeaks",
+      "originalItemClass": "TalismanItemData"
+    },
+    {
+      "id": 12701192,
+      "guid": "baf8a77f-200a-452c-9dca-03ddead239b5",
+      "name": "Talisman - Human - Walk Air",
+      "region": "Shiverbeaks",
+      "originalItemClass": "TalismanItemData"
+    },
+    {
+      "id": 12701193,
+      "guid": "bb5f3738-adf0-44e7-b36c-cd11f17c95f6",
+      "name": "Beebz Head Vindra Variant",
+      "region": "Thuintir",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701194,
+      "guid": "bd1c260c-d852-4a71-8ae6-2cc63ce363f5",
+      "name": "Beebz Body Rain Variant",
+      "region": "Shiverbeaks",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701195,
+      "guid": "c002e50a-9516-4365-aa4d-ec474c305ab8",
+      "name": "Level_Golden_7_FloatingRuins1_GoldenGear1",
+      "region": "Thuintir",
+      "originalItemClass": "GearItemData"
+    },
+    {
+      "id": 12701196,
+      "guid": "c07ae6d0-7fa5-4486-a987-f0877945c697",
+      "name": "TalismanItemSlotDataJester",
+      "region": "Lokitana",
+      "originalItemClass": "TalismanItemSlotData"
+    },
+    {
+      "id": 12701197,
+      "guid": "c0959e35-e547-40bd-af1f-10f3b8fb4f48",
+      "name": "Talisman - Attack - ShoulderTackle",
+      "region": "Shiverbeaks",
+      "originalItemClass": "TalismanItemData"
+    },
+    {
+      "id": 12701198,
+      "guid": "c0a20288-7c09-4d36-acdf-fb843270816b",
+      "name": "Beebz Body Yakuza",
+      "region": "Lokitana",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701199,
+      "guid": "c1485ac7-3038-437d-934e-e584e0f3e944",
+      "name": "Level_Golden_12_FloodedMonastery_GoldenGear1",
+      "region": "Thuintir",
+      "originalItemClass": "GearItemData"
+    },
+    {
+      "id": 12701200,
+      "guid": "c198dbf8-b45f-479a-a43f-1063b0071c0f",
+      "name": "Beebz Head Default Variant 1",
+      "region": "Lokitana",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701201,
+      "guid": "c43001cc-9152-466f-8d73-397fb1e71efb",
+      "name": "Beebz Mask Space Snail",
+      "region": "Lokitana",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701202,
+      "guid": "c4b2b435-a241-4058-99f5-36e91e40956e",
+      "name": "Level_Ruins_11_JesterJuicery_GoldenGear1",
+      "region": "Lokitana",
+      "originalItemClass": "GearItemData"
+    },
+    {
+      "id": 12701203,
+      "guid": "ca56ad4d-aabf-425c-b55d-9f7b678f3cfa",
+      "name": "Level_Golden_2_BlueCaves_GoldenGear1",
+      "region": "Thuintir",
+      "originalItemClass": "GearItemData"
+    },
+    {
+      "id": 12701204,
+      "guid": "cbab10be-4455-445c-9d66-eb24d16391d2",
+      "name": "Talisman - Snake - Snake Cling",
+      "region": "Thuintir",
+      "originalItemClass": "TalismanItemData"
+    },
+    {
+      "id": 12701205,
+      "guid": "cc7583db-249a-48b0-98d8-2fff1a5acfe8",
+      "name": "Beebz Body Rain",
+      "region": "Shiverbeaks",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701206,
+      "guid": "cf6c025b-de8a-4309-b6a8-6498af66e18b",
+      "name": "Talisman - Bat - Boost",
+      "region": "Lokitana",
+      "originalItemClass": "TalismanItemData"
+    },
+    {
+      "id": 12701207,
+      "guid": "cf8376da-1592-4b6e-93fb-5911cc0a66b3",
+      "name": "Beebz Body Gamer Variant Slimesan",
+      "region": "Thuintir",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701208,
+      "guid": "d04d0ecf-6e07-401e-b714-a11cd956e7a0",
+      "name": "Level_Frigid_5_Lighthouse_GoldenGear1",
+      "region": "Shiverbeaks",
+      "originalItemClass": "GearItemData"
+    },
+    {
+      "id": 12701209,
+      "guid": "d124515a-f33a-4be4-a75d-51c703057f47",
+      "name": "Level_Frigid_11_Tundra2Burg_GoldenGear1",
+      "region": "Shiverbeaks",
+      "originalItemClass": "GearItemData"
+    },
+    {
+      "id": 12701210,
+      "guid": "d238061e-7778-40b6-b983-2ddd6d15edf2",
+      "name": "Level_Ruins_4_Windmills_GoldenGear1",
+      "region": "Lokitana",
+      "originalItemClass": "GearItemData"
+    },
+    {
+      "id": 12701211,
+      "guid": "d2a7826f-24df-451b-b421-059c177a76e4",
+      "name": "Talisman - Human - Dimension Hop",
+      "region": "Shiverbeaks",
+      "originalItemClass": "TalismanItemData"
+    },
+    {
+      "id": 12701212,
+      "guid": "d4151b41-ea23-4c20-9b68-2bcf1d7c00f2",
+      "name": "Beebz Head Rain",
+      "region": "Shiverbeaks",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701213,
+      "guid": "d4cf2cc8-b268-4188-bb59-a8133a50d7f4",
+      "name": "Talisman - Spin - Longer",
+      "region": "Lokitana",
+      "originalItemClass": "TalismanItemData"
+    },
+    {
+      "id": 12701214,
+      "guid": "d6ebd6d6-0007-4ce5-ba89-3852bcdb5d4d",
+      "name": "Talisman - Bat - Bat Glide",
+      "region": "Shiverbeaks",
+      "originalItemClass": "TalismanItemData"
+    },
+    {
+      "id": 12701215,
+      "guid": "da186cab-3c79-4340-b8b4-cdb285186e79",
+      "name": "Beebz Body Kappernian",
+      "region": "Thuintir",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701216,
+      "guid": "db168bd9-8e85-4b98-9579-39f4c3b1e162",
+      "name": "Beebz Body Scientist",
+      "region": "Shiverbeaks",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701217,
+      "guid": "db5699ec-de6a-42ed-9cc5-70ae836d0005",
+      "name": "Beebz Body Arctic",
+      "region": "Shiverbeaks",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701218,
+      "guid": "ddba437f-e131-46d9-bcfc-ec1d9ed2707a",
+      "name": "Talisman - Jump - Twirl Jump",
+      "region": "Shiverbeaks",
+      "originalItemClass": "TalismanItemData"
+    },
+    {
+      "id": 12701219,
+      "guid": "df65c9e8-ea66-4f4a-bb34-a4e8e69794dc",
+      "name": "Beebz Head Roc Variant",
+      "region": "Thuintir",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701220,
+      "guid": "e0634c65-ae50-4988-be27-2055cddb0c84",
+      "name": "Beebz Body Roc",
+      "region": "Thuintir",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701221,
+      "guid": "e13d2644-7dbe-46ff-aceb-5a10a02bef29",
+      "name": "Beebz Mask Lamp Toy",
+      "region": "Shiverbeaks",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701222,
+      "guid": "e1d51818-c82e-42e5-be80-405274eebec5",
+      "name": "Beebz Body Default Dress Variant 2",
+      "region": "Lokitana",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701223,
+      "guid": "e735f417-d115-4c4e-8982-62fd5e8b4834",
+      "name": "Talisman - Spin - Whirlwind",
+      "region": "Lokitana",
+      "originalItemClass": "TalismanItemData"
+    },
+    {
+      "id": 12701224,
+      "guid": "e7dc10eb-f42a-4bba-9a69-4f53304b6fc4",
+      "name": "Beebz Head Default Variant 2",
+      "region": "Lokitana",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701225,
+      "guid": "e8f85d56-5295-4296-b213-1e9970915b47",
+      "name": "Beebz Body Midgi Barrel",
+      "region": "Thuintir",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701226,
+      "guid": "ebb563f7-b810-4a98-adb5-d3b548c83758",
+      "name": "Level_Ruins_7_TradePost_GoldenGear1",
+      "region": "Lokitana",
+      "originalItemClass": "GearItemData"
+    },
+    {
+      "id": 12701227,
+      "guid": "ebb7e707-c511-4c19-99aa-1d55f38f2e3a",
+      "name": "Beebz Body Kappernian Variant 1",
+      "region": "Thuintir",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701228,
+      "guid": "ee9af3c2-b8e1-4d38-a372-36323995f6a7",
+      "name": "Level_Ruins_12_InvisibleTower_GoldenGear1",
+      "region": "Lokitana",
+      "originalItemClass": "GearItemData"
+    },
+    {
+      "id": 12701229,
+      "guid": "efa20536-dd8f-43c2-9dbc-29e0f623a0f6",
+      "name": "Level_Ruins_5_WarehouseIsland_GoldenGear1",
+      "region": "Lokitana",
+      "originalItemClass": "GearItemData"
+    },
+    {
+      "id": 12701230,
+      "guid": "f018ce6b-5e9b-4de3-955b-519f293188a5",
+      "name": "Beebz Head DK Space",
+      "region": "Thuintir",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701231,
+      "guid": "f2380cf3-2d35-450e-8b66-863f2f4d8390",
+      "name": "Beebz Head Kappernian",
+      "region": "Thuintir",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701232,
+      "guid": "f4a735a2-efb0-4d57-91af-e3c72e47ebcc",
+      "name": "Beebz Mask Skeleton",
+      "region": "Thuintir",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701233,
+      "guid": "f8167cfb-fb15-47a9-8fe7-98c5f6542172",
+      "name": "Beebz Body Gearserker",
+      "region": "Shiverbeaks",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701234,
+      "guid": "f8d84de9-b4fd-4946-ac04-d2f518a8e789",
+      "name": "TalismanItemSlotDataRoc",
+      "region": "Thuintir",
+      "originalItemClass": "TalismanItemSlotData"
+    },
+    {
+      "id": 12701235,
+      "guid": "f9255c20-1f4c-4920-8e14-e251d786d9e4",
+      "name": "Talisman - Bat - Arrow",
+      "region": "Lokitana",
+      "originalItemClass": "TalismanItemData"
+    },
+    {
+      "id": 12701236,
+      "guid": "f9fdf19e-a85d-4c2b-9725-c07551fc3774",
+      "name": "Level_Frigid_9_Tracy_GoldenGear1",
+      "region": "Shiverbeaks",
+      "originalItemClass": "GearItemData"
+    },
+    {
+      "id": 12701237,
+      "guid": "fa363b0d-5a49-4dd8-8909-0dd3f96dd1b7",
+      "name": "Beebz Head Yakuza",
+      "region": "Lokitana",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701238,
+      "guid": "fb45cdad-d0fa-47ef-9911-42ba762431ad",
+      "name": "Level_Golden_4_Whirlpool_GoldenGear1",
+      "region": "Thuintir",
+      "originalItemClass": "GearItemData"
+    },
+    {
+      "id": 12701239,
+      "guid": "fc35033a-abd1-41fb-9c87-7b2cc1281ffc",
+      "name": "Beebz Head Skeleton Variant 1",
+      "region": "Shiverbeaks",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701240,
+      "guid": "fca43057-a493-443c-9676-18132d23af64",
+      "name": "Talisman - Snake - Optica",
+      "region": "Thuintir",
+      "originalItemClass": "TalismanItemData"
+    },
+    {
+      "id": 12701241,
+      "guid": "fcac53b2-4c7b-4c4b-9b48-4c114e060d3a",
+      "name": "Beebz Mask Trashbin Creepy",
+      "region": "Lokitana",
+      "originalItemClass": "OutfitItemData"
+    },
+    {
+      "id": 12701242,
+      "guid": "fde08a85-5d7c-4781-9bfa-97428693f0cb",
+      "name": "Talisman - Human - Rollerskates",
+      "region": "Shiverbeaks",
+      "originalItemClass": "TalismanItemData"
+    },
+    {
+      "id": 12701243,
+      "guid": "ff6051c9-85dc-4bf9-989b-d8e4c666441d",
+      "name": "Talisman - Human - Guardian",
+      "region": "Shiverbeaks",
+      "originalItemClass": "TalismanItemData"
+    },
+    {
+      "id": 12701244,
+      "guid": "ff7217ba-4888-4e73-b792-10d54b95bcd3",
+      "name": "Talisman - Human - Walk Ice",
+      "region": "Lokitana",
+      "originalItemClass": "TalismanItemData"
+    },
+    {
+      "id": 12701245,
+      "guid": "ffce5776-cc8f-46ae-9fa3-4bed653268a9",
+      "name": "Talisman - Human - 2D Mode",
+      "region": "Lokitana",
+      "originalItemClass": "TalismanItemData"
+    },
+    {
+      "id": 12701246,
+      "guid": "5fc265fc-3239-405c-88e9-bbbc448fad87",
+      "name": "Baby Rescue: ChumNest",
+      "region": "Lokitana",
+      "originalItemClass": "KappernianBabyEvent"
+    },
+    {
+      "id": 12701247,
+      "guid": "9c015a8c-7b43-4d2b-b77b-2254c00ab472",
+      "name": "Baby Rescue: Runa",
+      "region": "Lokitana",
+      "originalItemClass": "KappernianBabyEvent"
+    },
+    {
+      "id": 12701248,
+      "guid": "bdb3147d-25fd-4848-9196-b8a6cf7fb8df",
+      "name": "Baby Rescue: BabyRescue",
+      "region": "Lokitana",
+      "originalItemClass": "KappernianBabyEvent"
+    },
+    {
+      "id": 12701249,
+      "guid": "7a0ea2df-a4bc-4394-bdc9-be277b36bc27",
+      "name": "Baby Rescue: Tundra1",
+      "region": "Shiverbeaks",
+      "originalItemClass": "KappernianBabyEvent"
+    },
+    {
+      "id": 12701250,
+      "guid": "b9b9ac3a-66f3-4fb8-8541-8799e2f15286",
+      "name": "Baby Rescue: Tundra2Burg",
+      "region": "Shiverbeaks",
+      "originalItemClass": "KappernianBabyEvent"
+    },
+    {
+      "id": 12701251,
+      "guid": "baad5732-ae50-45b7-895b-2c8a4f5dd31b",
+      "name": "Baby Rescue: Volcano1",
+      "region": "Shiverbeaks",
+      "originalItemClass": "KappernianBabyEvent"
+    },
+    {
+      "id": 12701252,
+      "guid": "539b9941-33b0-4761-af2b-3adf1631ddca",
+      "name": "Baby Rescue: SewerRuins",
+      "region": "Thuintir",
+      "originalItemClass": "KappernianBabyEvent"
+    },
+    {
+      "id": 12701253,
+      "guid": "ffd5ce56-6ac2-4ce3-8a7e-532261d67dea",
+      "name": "Baby Rescue: FloodedMonastery",
+      "region": "Thuintir",
+      "originalItemClass": "KappernianBabyEvent"
+    },
+    {
+      "id": 12701254,
+      "guid": "9dc4cc5a-36f5-4964-8083-af11cd4785ff",
+      "name": "Baby Rescue: MushroomVillage",
+      "region": "Thuintir",
+      "originalItemClass": "KappernianBabyEvent"
+    },
+    {
+      "id": 12701255,
+      "guid": "ap-baby-token-src-ChumNest",
+      "name": "Baby Token Source: ChumNest",
+      "region": "Lokitana",
+      "originalItemClass": "BabyTokenSource"
+    },
+    {
+      "id": 12701256,
+      "guid": "ap-baby-token-src-Runa",
+      "name": "Baby Token Source: Runa",
+      "region": "Lokitana",
+      "originalItemClass": "BabyTokenSource"
+    },
+    {
+      "id": 12701257,
+      "guid": "ap-baby-token-src-BabyRescue",
+      "name": "Baby Token Source: BabyRescue",
+      "region": "Lokitana",
+      "originalItemClass": "BabyTokenSource"
+    },
+    {
+      "id": 12701258,
+      "guid": "ap-baby-token-src-Tundra1",
+      "name": "Baby Token Source: Tundra1",
+      "region": "Shiverbeaks",
+      "originalItemClass": "BabyTokenSource"
+    },
+    {
+      "id": 12701259,
+      "guid": "ap-baby-token-src-Tundra2Burg",
+      "name": "Baby Token Source: Tundra2Burg",
+      "region": "Shiverbeaks",
+      "originalItemClass": "BabyTokenSource"
+    },
+    {
+      "id": 12701260,
+      "guid": "ap-baby-token-src-Volcano1",
+      "name": "Baby Token Source: Volcano1",
+      "region": "Shiverbeaks",
+      "originalItemClass": "BabyTokenSource"
+    },
+    {
+      "id": 12701261,
+      "guid": "ap-baby-token-src-SewerRuins",
+      "name": "Baby Token Source: SewerRuins",
+      "region": "Thuintir",
+      "originalItemClass": "BabyTokenSource"
+    },
+    {
+      "id": 12701262,
+      "guid": "ap-baby-token-src-FloodedMonastery",
+      "name": "Baby Token Source: FloodedMonastery",
+      "region": "Thuintir",
+      "originalItemClass": "BabyTokenSource"
+    },
+    {
+      "id": 12701263,
+      "guid": "ap-baby-token-src-MushroomVillage",
+      "name": "Baby Token Source: MushroomVillage",
+      "region": "Thuintir",
+      "originalItemClass": "BabyTokenSource"
+    }
+  ]
+}
